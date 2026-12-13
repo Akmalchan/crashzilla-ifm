@@ -1,0 +1,2085 @@
+{
+ "id": "2026-12-13-19-25-47-2cbd",
+ "createdAt": "2026-12-13T19:25:47.121Z",
+ "input": {
+  "speedKmh": 56,
+  "pulseMs": 95,
+  "rebound": 0.12,
+  "belted": true,
+  "airbag": true,
+  "age": 35,
+  "massKg": 78
+ },
+ "car": "Tesla Model 3",
+ "fix": true,
+ "fixRounds": 2,
+ "photo": "/pan2/2026-12-13-19-25-47-2cbd/input.jpg",
+ "physics": {
+  "text": "56 km/h full frontal impact, belted, frontal airbag fires. Physics: torso travels 42 cm forward (far lean), head hits the airbag, belt keeps the pelvis in the seat. Frontal crash: side curtain airbags stay stowed.",
+  "lean": "far",
+  "torsoCm": 41.869406188363975,
+  "headContact": "airbag",
+  "risk": {
+   "head": 0.007972019250116258,
+   "chest": 0.04261576256687115,
+   "neck": 0.062031164766227206,
+   "femur": 0.011228143150383531,
+   "joint": 0.11916472152969293
+  },
+  "metrics": {
+   "deltaVKmh": 62.720000000000006,
+   "peakCarG": 29.365054639488264,
+   "peakChestG": 28.87787735375779,
+   "chestG3ms": 23.677717363350084,
+   "peakHeadG": 57.06542894694018,
+   "hic15": 289.6909809158542,
+   "chestDeflMm": 29.203296703296704,
+   "nij": 0.25945763537084066,
+   "femurKN": 2.534372177549333,
+   "maxTorsoTravelCm": 41.869406188363975,
+   "stoppingDistanceCm": 167.9671441387648
+  }
+ },
+ "versions": [
+  {
+   "i": 0,
+   "seed": 1000,
+   "prompt": "Inside a Tesla Model 3 during a 56 km/h frontal crash into a concrete wall, filmed by a camera fixed behind the driver seat. A red crash-test dummy wearing a seatbelt sits in the driver seat holding the steering wheel. At 1 second the car hits the wall: the whole cabin jolts, the dummy is thrown forward, the steering-wheel airbag inflates in front of the dummy and the head sinks into it, the seatbelt locks across the chest and holds the pelvis in the seat, then the body rebounds into the seat. The dummy stays one solid body with a short rigid neck. Static camera mounted to the car, no cuts.",
+   "status": "pass",
+   "video": "/pan2/2026-12-13-19-25-47-2cbd/v0/output.mp4",
+   "genSeconds": 16.086,
+   "caption": "{\"video_style\":\"Realistic crash-test footage, one continuous static shot from a camera fixed inside the cabin, no cuts.\",\"lighting\":\"Bright overcast daylight through the windshield and side glass, neutral cool interior tones.\",\"perspective_view\":\"Camera fixed behind and slightly above the driver seat, looking forward over the black leather headrest at the driver, steering wheel and windshield.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"crash dummy\",\"subject_attribute\":\"red-bodied crash-test dummy with yellow and black circular head marking, short rigid neck, black seatbelt across chest and lap\"}],\"init_frame_visual_description\":\"View from inside a Tesla Model 3 cabin, looking forward over the black leather driver headrest. A red crash-test dummy with a yellow and black circular marking on its head sits upright in the driver seat, both hands gripping the black steering wheel with its emblem at the center. A black seatbelt crosses its chest. The minimalist dashboard and central screen are visible, and through the windshield a flat concrete wall sits close ahead under bright overcast daylight.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 5\",\"event_description\":\"The car travels forward toward the concrete wall. At one second the cabin jolts violently from the frontal impact. The dummy is thrown forward, the steering-wheel airbag deploys in a burst of white fabric in front of the dummy, and its head sinks into the inflated bag. The seatbelt locks taut across the chest, holding the pelvis against the seat. The body then rebounds backward into the seat as the airbag deflates. The dummy remains one solid body with a short rigid neck throughout. The static camera shakes briefly with the impact then holds steady.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1\",\"action\":\"<|Subject1|> sits upright gripping the steering wheel as the car approaches the wall\"},{\"time_range_sec\":\"1 to 2\",\"action\":\"<|Subject1|> is thrown forward as the airbag deploys, head sinking into the inflated bag while the seatbelt locks across the chest\"},{\"time_range_sec\":\"2 to 5\",\"action\":\"<|Subject1|> rebounds backward into the seat, airbag deflating, seatbelt holding the body in place\"}]}],\"quality\":{\"video_quality\":\"sharp realistic crash-test footage with natural motion blur during impact\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+   "read": {
+    "frames": [
+     {
+      "t": 0.25,
+      "front_airbag": false,
+      "side_curtain_airbag": false,
+      "lean": 0,
+      "head_contact": "none",
+      "in_seat": true,
+      "neck_length_ratio": 1
+     },
+     {
+      "t": 0.75,
+      "front_airbag": false,
+      "side_curtain_airbag": false,
+      "lean": 0,
+      "head_contact": "none",
+      "in_seat": true,
+      "neck_length_ratio": 1
+     },
+     {
+      "t": 1.25,
+      "front_airbag": true,
+      "side_curtain_airbag": false,
+      "lean": 1,
+      "head_contact": "none",
+      "in_seat": true,
+      "neck_length_ratio": 1
+     },
+     {
+      "t": 1.75,
+      "front_airbag": true,
+      "side_curtain_airbag": false,
+      "lean": 1,
+      "head_contact": "none",
+      "in_seat": true,
+      "neck_length_ratio": 1.3
+     },
+     {
+      "t": 2.25,
+      "front_airbag": true,
+      "side_curtain_airbag": false,
+      "lean": 2,
+      "head_contact": "airbag",
+      "in_seat": true,
+      "neck_length_ratio": 1.45
+     },
+     {
+      "t": 2.75,
+      "front_airbag": true,
+      "side_curtain_airbag": false,
+      "lean": 2,
+      "head_contact": "airbag",
+      "in_seat": true,
+      "neck_length_ratio": 1.45
+     },
+     {
+      "t": 3.25,
+      "front_airbag": true,
+      "side_curtain_airbag": false,
+      "lean": 1,
+      "head_contact": "airbag",
+      "in_seat": true,
+      "neck_length_ratio": 1.1
+     },
+     {
+      "t": 3.75,
+      "front_airbag": true,
+      "side_curtain_airbag": false,
+      "lean": 1,
+      "head_contact": "none",
+      "in_seat": true,
+      "neck_length_ratio": 1
+     },
+     {
+      "t": 4.25,
+      "front_airbag": true,
+      "side_curtain_airbag": false,
+      "lean": 0,
+      "head_contact": "none",
+      "in_seat": true,
+      "neck_length_ratio": 1
+     },
+     {
+      "t": 4.75,
+      "front_airbag": true,
+      "side_curtain_airbag": false,
+      "lean": 1,
+      "head_contact": "none",
+      "in_seat": true,
+      "neck_length_ratio": 1.25
+     }
+    ],
+    "impact_t": 1.25,
+    "violations": [
+     {
+      "t": 1.25,
+      "type": "scene",
+      "severity": "minor",
+      "what": "The airbag is fully inflated, but the dummy and cabin show almost no jolt. The body barely moves at the moment of impact."
+     },
+     {
+      "t": 2.25,
+      "type": "anatomy",
+      "severity": "minor",
+      "what": "The forward lean only reaches moderate. The torso never comes close to the planned ~42 cm far lean toward the wheel."
+     },
+     {
+      "t": 1.75,
+      "type": "anatomy",
+      "severity": "minor",
+      "what": "The head twists sideways and the neck spring stretches noticeably, to about 1.3-1.45x its resting length. This is near the plausible limit."
+     },
+     {
+      "t": 0.25,
+      "type": "scene",
+      "severity": "minor",
+      "what": "No seatbelt is clearly visible across the chest in any frame, so the belt-locking action is not shown."
+     },
+     {
+      "t": 4.75,
+      "type": "scene",
+      "severity": "minor",
+      "what": "The airbag stays fully inflated through the end and never deflates. The dummy leans and its neck stretches again after the rebound."
+     },
+     {
+      "t": 2.75,
+      "type": "anatomy",
+      "severity": "minor",
+      "what": "Both hands stay gripping the wheel throughout the crash, behind or through the inflated airbag."
+     }
+    ],
+    "summary": "The cabin and camera stay static with no cuts. The steering-wheel airbag is already inflated at 1.25 s, and the side curtains correctly stay stowed. The dummy moves forward only moderately (peak around 2.25-2.75 s), and its head meets the top of the airbag, with the neck spring stretching about 1.45x. It then rebounds into the seat by about 3.75-4.25 s. The motion is understated compared with the planned far lean. There is little visible cabin jolt, no clear seatbelt, and the hands stay fixed on the wheel. There are no major anatomy or scene breaks."
+   },
+   "check": {
+    "checks": [
+     {
+      "id": "neck",
+      "label": "Neck stretch (physics allows ~1.4×)",
+      "hard": true,
+      "expected": "≤ 1.5× resting length",
+      "observed": "1.4×",
+      "pass": true
+     },
+     {
+      "id": "anatomy",
+      "label": "Body stays one solid body",
+      "hard": true,
+      "expected": "nothing detaches or passes through the car",
+      "observed": "ok",
+      "pass": true
+     },
+     {
+      "id": "scene",
+      "label": "Nothing important appears or vanishes",
+      "hard": true,
+      "expected": "same cabin, same objects",
+      "observed": "ok",
+      "pass": true
+     },
+     {
+      "id": "airbag",
+      "label": "Frontal airbag",
+      "hard": true,
+      "expected": "fires",
+      "observed": "fires",
+      "pass": true
+     },
+     {
+      "id": "curtain",
+      "label": "Side curtain airbag (frontal crash)",
+      "hard": true,
+      "expected": "stays stowed",
+      "observed": "stowed",
+      "pass": true
+     },
+     {
+      "id": "lean",
+      "label": "How far the torso is thrown",
+      "hard": false,
+      "expected": "far (42 cm)",
+      "observed": "moderate",
+      "pass": true
+     },
+     {
+      "id": "head",
+      "label": "What the head hits",
+      "hard": false,
+      "expected": "airbag",
+      "observed": "airbag",
+      "pass": true
+     },
+     {
+      "id": "seat",
+      "label": "Pelvis stays in the seat",
+      "hard": false,
+      "expected": "stays in seat",
+      "observed": "stays in seat",
+      "pass": true
+     },
+     {
+      "id": "timing",
+      "label": "Impact time",
+      "hard": false,
+      "expected": "1.0 s",
+      "observed": "1.3 s",
+      "pass": true
+     }
+    ],
+    "agreement": 1,
+    "verdict": "pass",
+    "perception": {
+     "headContact": "airbag",
+     "maxLean": 2,
+     "airbag": true,
+     "leftSeat": false,
+     "impactT": 1.25,
+     "neck": 1.45
+    },
+    "minor": [
+     "The airbag is fully inflated, but the dummy and cabin show almost no jolt. The body barely moves at the moment of impact. (1.25s)",
+     "The forward lean only reaches moderate. The torso never comes close to the planned ~42 cm far lean toward the wheel. (2.25s)",
+     "The head twists sideways and the neck spring stretches noticeably, to about 1.3-1.45x its resting length. This is near the plausible limit. (1.75s)",
+     "No seatbelt is clearly visible across the chest in any frame, so the belt-locking action is not shown. (0.25s)",
+     "The airbag stays fully inflated through the end and never deflates. The dummy leans and its neck stretches again after the rebound. (4.75s)",
+     "Both hands stay gripping the wheel throughout the crash, behind or through the inflated airbag. (2.75s)"
+    ]
+   },
+   "fixes": []
+  },
+  {
+   "i": 1,
+   "seed": 1137,
+   "prompt": "Inside a Tesla Model 3 during a 56 km/h frontal crash into a concrete wall, filmed by a camera fixed behind the driver seat. A red crash-test dummy wearing a seatbelt sits in the driver seat holding the steering wheel. At 1 second the car hits the wall: the whole cabin jolts, the dummy is thrown forward, the steering-wheel airbag inflates in front of the dummy and the head sinks into it, the seatbelt locks across the chest and holds the pelvis in the seat, then the body rebounds into the seat. The dummy stays one solid body with a short rigid neck. Static camera mounted to the car, no cuts.",
+   "status": "rejected",
+   "video": "/pan2/2026-12-13-19-25-47-2cbd/v1/output.mp4",
+   "genSeconds": 16.174,
+   "caption": "{\"video_style\":\"Raw handheld-style crash-test footage inside a car cabin, one continuous static shot with no cuts, realistic documentary quality.\",\"lighting\":\"Bright overcast daylight streaming through the windshield and side windows, neutral cool interior tones, no artificial grading.\",\"perspective_view\":\"Fixed camera mounted behind the driver seat, framing the driver from the rear-left in a medium shot showing the seat back, dummy torso, steering wheel and windshield.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Crash-test dummy\",\"subject_attribute\":\"Red-bodied crash-test dummy with a yellow-and-black circular marking on its head, wearing a black seatbelt across the chest, seated in the driver seat with both hands on the steering wheel.\"}],\"init_frame_visual_description\":\"Inside a Tesla Model 3 cabin, a camera fixed behind the driver seat frames the scene from the rear-left. A red crash-test dummy with a yellow-and-black circular marking on its head sits upright in the driver seat, both hands gripping the steering wheel, a black seatbelt crossing its chest. The black leather driver seat back fills the left foreground. Through the windshield, a flat concrete wall sits close ahead, with a building and railing visible beyond it under bright overcast daylight. The cabin interior is neutral grey and white, and the dummy's posture is calm and still, consistent with the vehicle traveling at speed just before impact.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 1\",\"event_description\":\"The car travels forward toward the concrete wall visible through the windshield. The dummy sits upright, hands on the steering wheel, seatbelt resting across its chest, with no sudden movement yet.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 1\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1\",\"action\":\"<|Subject1|> sits upright in the driver seat, both hands gripping the steering wheel, body still and stable.\"}]},{\"event_index\":1,\"time_range_sec\":\"1 to 5\",\"event_description\":\"The car strikes the concrete wall head-on. The entire cabin jolts violently forward. The dummy is thrown forward from the seat, the steering-wheel airbag deploys instantly in front of the dummy's chest and face, and the dummy's head sinks into the inflating bag. The seatbelt locks taut across the chest, restraining the upper body while the pelvis stays seated. The dummy's body then rebounds backward into the seat as the airbag begins to deflate. The dummy remains one solid rigid body with a short stiff neck throughout, with no limb separation or unnatural bending.\",\"camera_motion\":[{\"time_range_sec\":\"1 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"1 to 1.3\",\"action\":\"<|Subject1|> is thrown forward abruptly as the cabin jolts from the frontal impact, both hands leaving the steering wheel as the body pitches forward.\"},{\"time_range_sec\":\"1.3 to 2.5\",\"action\":\"<|Subject1|>'s head and upper torso sink into the deployed steering-wheel airbag while the seatbelt locks across the chest, holding the pelvis firmly in the seat.\"},{\"time_range_sec\":\"2.5 to 5\",\"action\":\"<|Subject1|>'s body rebounds backward into the driver seat as the airbag deflates, the dummy remaining a single rigid body with a short neck, settling back against the seatback.\"}]}],\"quality\":{\"video_quality\":\"Realistic crash-test footage, natural motion blur during impact, stable framing throughout\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+   "read": {
+    "frames": [
+     {
+      "t": 0.25,
+      "front_airbag": false,
+      "side_curtain_airbag": false,
+      "lean": 0,
+      "head_contact": "none",
+      "in_seat": true,
+      "neck_length_ratio": 1
+     },
+     {
+      "t": 0.75,
+      "front_airbag": false,
+      "side_curtain_airbag": false,
+      "lean": 0,
+      "head_contact": "none",
+      "in_seat": true,
+      "neck_length_ratio": 1
+     },
+     {
+      "t": 1.25,
+      "front_airbag": true,
+      "side_curtain_airbag": false,
+      "lean": 1,
+      "head_contact": "none",
+      "in_seat": true,
+      "neck_length_ratio": 1
+     },
+     {
+      "t": 1.75,
+      "front_airbag": true,
+      "side_curtain_airbag": false,
+      "lean": 1,
+      "head_contact": "none",
+      "in_seat": true,
+      "neck_length_ratio": 1
+     },
+     {
+      "t": 2.25,
+      "front_airbag": true,
+      "side_curtain_airbag": false,
+      "lean": 2,
+      "head_contact": "airbag",
+      "in_seat": true,
+      "neck_length_ratio": 1.1
+     },
+     {
+      "t": 2.75,
+      "front_airbag": true,
+      "side_curtain_airbag": false,
+      "lean": 3,
+      "head_contact": "airbag",
+      "in_seat": true,
+      "neck_length_ratio": 1.3
+     },
+     {
+      "t": 3.25,
+      "front_airbag": true,
+      "side_curtain_airbag": false,
+      "lean": 3,
+      "head_contact": "airbag",
+      "in_seat": true,
+      "neck_length_ratio": 1.5
+     },
+     {
+      "t": 3.75,
+      "front_airbag": true,
+      "side_curtain_airbag": false,
+      "lean": 3,
+      "head_contact": "airbag",
+      "in_seat": true,
+      "neck_length_ratio": 1.6
+     },
+     {
+      "t": 4.25,
+      "front_airbag": true,
+      "side_curtain_airbag": false,
+      "lean": 3,
+      "head_contact": "airbag",
+      "in_seat": true,
+      "neck_length_ratio": 1.6
+     },
+     {
+      "t": 4.75,
+      "front_airbag": true,
+      "side_curtain_airbag": false,
+      "lean": 2,
+      "head_contact": "airbag",
+      "in_seat": true,
+      "neck_length_ratio": 1.7
+     }
+    ],
+    "impact_t": 1.25,
+    "violations": [
+     {
+      "t": 3.75,
+      "type": "anatomy",
+      "severity": "major",
+      "what": "The dummy's neck stretches into a long ribbed column, about 1.6-1.7x its resting length. This gets worse through 4.75 s instead of staying a short rigid neck."
+     },
+     {
+      "t": 3.25,
+      "type": "scene",
+      "severity": "major",
+      "what": "A red/white shoulder strap (seatbelt) suddenly appears over the left shoulder. No belt was visible in earlier frames."
+     },
+     {
+      "t": 2.75,
+      "type": "anatomy",
+      "severity": "minor",
+      "what": "The head rotates noticeably sideways toward the left window during a pure frontal impact."
+     },
+     {
+      "t": 2.25,
+      "type": "scene",
+      "severity": "minor",
+      "what": "The forward motion is far too slow. The body takes about 2 s to reach maximum lean, where a real 56 km/h crash takes about 0.1 s."
+     },
+     {
+      "t": 4.75,
+      "type": "scene",
+      "severity": "minor",
+      "what": "The airbag stays fully inflated more than 3 s after deployment instead of deflating."
+     },
+     {
+      "t": 4.75,
+      "type": "scene",
+      "severity": "minor",
+      "what": "The rebound is incomplete. The dummy is still leaning forward at the end and never clearly returns into the seat."
+     }
+    ],
+    "summary": "The dummy sits still until about 1.25 s, when the steering-wheel airbag appears already inflated. The dummy then leans forward slowly, and the head reaches the airbag around 2.25-2.75 s while the windshield cracks. Side curtains stay stowed and the pelvis stays in the seat. Major problems: the neck progressively stretches to about 1.7x its length, and a seatbelt strap appears out of nowhere at 3.25 s. The motion is also unrealistically slow, the airbag never deflates, and the rebound is only partial."
+   },
+   "check": {
+    "checks": [
+     {
+      "id": "neck",
+      "label": "Neck stretch (physics allows ~1.4×)",
+      "hard": true,
+      "expected": "≤ 1.5× resting length",
+      "observed": "1.7×",
+      "pass": false
+     },
+     {
+      "id": "anatomy",
+      "label": "Body stays one solid body",
+      "hard": true,
+      "expected": "nothing detaches or passes through the car",
+      "observed": "The dummy's neck stretches into a long ribbed column, about 1.6-1.7x its resting length. This gets worse through 4.75 s instead of staying a short rigid neck. (3.75s)",
+      "pass": false
+     },
+     {
+      "id": "scene",
+      "label": "Nothing important appears or vanishes",
+      "hard": true,
+      "expected": "same cabin, same objects",
+      "observed": "A red/white shoulder strap (seatbelt) suddenly appears over the left shoulder. No belt was visible in earlier frames. (3.25s)",
+      "pass": false
+     },
+     {
+      "id": "airbag",
+      "label": "Frontal airbag",
+      "hard": true,
+      "expected": "fires",
+      "observed": "fires",
+      "pass": true
+     },
+     {
+      "id": "curtain",
+      "label": "Side curtain airbag (frontal crash)",
+      "hard": true,
+      "expected": "stays stowed",
+      "observed": "stowed",
+      "pass": true
+     },
+     {
+      "id": "lean",
+      "label": "How far the torso is thrown",
+      "hard": false,
+      "expected": "far (42 cm)",
+      "observed": "far",
+      "pass": true
+     },
+     {
+      "id": "head",
+      "label": "What the head hits",
+      "hard": false,
+      "expected": "airbag",
+      "observed": "airbag",
+      "pass": true
+     },
+     {
+      "id": "seat",
+      "label": "Pelvis stays in the seat",
+      "hard": false,
+      "expected": "stays in seat",
+      "observed": "stays in seat",
+      "pass": true
+     },
+     {
+      "id": "timing",
+      "label": "Impact time",
+      "hard": false,
+      "expected": "1.0 s",
+      "observed": "1.3 s",
+      "pass": true
+     }
+    ],
+    "agreement": 0.6666666666666666,
+    "verdict": "reject",
+    "perception": {
+     "headContact": "airbag",
+     "maxLean": 3,
+     "airbag": true,
+     "leftSeat": false,
+     "impactT": 1.25,
+     "neck": 1.7
+    },
+    "minor": [
+     "The head rotates noticeably sideways toward the left window during a pure frontal impact. (2.75s)",
+     "The forward motion is far too slow. The body takes about 2 s to reach maximum lean, where a real 56 km/h crash takes about 0.1 s. (2.25s)",
+     "The airbag stays fully inflated more than 3 s after deployment instead of deflating. (4.75s)",
+     "The rebound is incomplete. The dummy is still leaning forward at the end and never clearly returns into the seat. (4.75s)"
+    ]
+   },
+   "fixes": [
+    {
+     "round": 1,
+     "caption": "{\"video_style\":\"Raw handheld-style crash-test footage inside a car cabin, one continuous static shot with no cuts, realistic documentary quality.\",\"lighting\":\"Bright overcast daylight streaming through the windshield and side windows, neutral cool interior tones, no artificial grading.\",\"perspective_view\":\"Fixed camera mounted behind the driver seat, framing the driver from the rear-left in a medium shot showing the seat back, dummy torso, steering wheel and windshield.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Crash-test dummy\",\"subject_attribute\":\"Red-bodied rigid crash-test dummy with a yellow-and-black circular marking on its head and a short stiff neck of fixed length, belted by a single black three-point seatbelt (diagonal strap over the left shoulder plus lap strap), seated in the driver seat with both hands on the steering wheel.\"}],\"init_frame_visual_description\":\"Inside a Tesla Model 3 cabin, a camera fixed behind the driver seat frames the scene from the rear-left. A red crash-test dummy with a yellow-and-black circular marking on its head sits upright in the driver seat, both hands gripping the steering wheel. A black three-point seatbelt is clearly visible from the first frame, its diagonal strap running over the left shoulder across the chest and its lap strap across the pelvis. The black leather driver seat back fills the left foreground. Through the windshield, a flat concrete wall sits close ahead, with a building and railing beyond it under bright overcast daylight. The cabin interior is neutral grey and white; the dummy is calm and still as the car travels at 56 km/h just before impact.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 1\",\"event_description\":\"The car travels forward at 56 km/h toward the concrete wall. The dummy sits upright, hands on the wheel, the same black seatbelt over its left shoulder and lap. No movement yet.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 1\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1\",\"action\":\"<|Subject1|> sits upright in the driver seat, both hands gripping the steering wheel, black seatbelt across chest and lap, body still.\"}]},{\"event_index\":1,\"time_range_sec\":\"1 to 5\",\"event_description\":\"Full frontal 56 km/h impact into the wall. Only the steering-wheel frontal airbag fires; the side curtain airbags stay stowed and nothing deploys from the roof rail or windows. The belt locks and keeps the pelvis in the seat while the torso leans far forward about 42 cm and the head hits the frontal airbag. The dummy is one rigid body throughout: its short neck only bends forward and back and never lengthens or stretches; no part detaches or passes through the car. The same black belt stays visible over the left shoulder the whole time; no other strap or object appears or vanishes.\",\"camera_motion\":[{\"time_range_sec\":\"1 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"1 to 1.3\",\"action\":\"The cabin jolts on impact; the frontal airbag inflates from the steering wheel; <|Subject1|>'s hands leave the wheel and the torso pitches forward while the black belt locks taut and the pelvis stays seated.\"},{\"time_range_sec\":\"1.3 to 2.2\",\"action\":\"<|Subject1|>'s torso reaches its far forward lean of about 42 cm and the head hits the frontal airbag; the short neck bends but keeps its exact resting length; side curtains remain stowed.\"},{\"time_range_sec\":\"2.2 to 3.2\",\"action\":\"<|Subject1|> rebounds backward as the airbag deflates, the rigid torso returning toward the seatback, neck short and unchanged, black belt still over the left shoulder.\"},{\"time_range_sec\":\"3.2 to 5\",\"action\":\"<|Subject1|> settles back against the seatback and stays still, one solid rigid body with a short neck of normal length, same belt and cabin as before.\"}]}],\"quality\":{\"video_quality\":\"Realistic crash-test footage, natural motion blur during impact, stable framing throughout, consistent objects and dummy proportions in every frame\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+     "video": "/pan2/2026-12-13-19-25-47-2cbd/v1/fixed/output.mp4",
+     "read": {
+      "frames": [
+       {
+        "t": 0.25,
+        "front_airbag": false,
+        "side_curtain_airbag": false,
+        "lean": 0,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1
+       },
+       {
+        "t": 0.75,
+        "front_airbag": false,
+        "side_curtain_airbag": false,
+        "lean": 0,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1
+       },
+       {
+        "t": 1.25,
+        "front_airbag": false,
+        "side_curtain_airbag": false,
+        "lean": 0,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1
+       },
+       {
+        "t": 1.75,
+        "front_airbag": false,
+        "side_curtain_airbag": false,
+        "lean": 1,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1
+       },
+       {
+        "t": 2.25,
+        "front_airbag": true,
+        "side_curtain_airbag": false,
+        "lean": 1,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1.1
+       },
+       {
+        "t": 2.75,
+        "front_airbag": true,
+        "side_curtain_airbag": false,
+        "lean": 3,
+        "head_contact": "airbag",
+        "in_seat": true,
+        "neck_length_ratio": 1.1
+       },
+       {
+        "t": 3.25,
+        "front_airbag": true,
+        "side_curtain_airbag": false,
+        "lean": 3,
+        "head_contact": "airbag",
+        "in_seat": true,
+        "neck_length_ratio": 1.2
+       },
+       {
+        "t": 3.75,
+        "front_airbag": true,
+        "side_curtain_airbag": false,
+        "lean": 3,
+        "head_contact": "airbag",
+        "in_seat": true,
+        "neck_length_ratio": 1.2
+       },
+       {
+        "t": 4.25,
+        "front_airbag": true,
+        "side_curtain_airbag": false,
+        "lean": 2,
+        "head_contact": "airbag",
+        "in_seat": true,
+        "neck_length_ratio": 1.5
+       },
+       {
+        "t": 4.75,
+        "front_airbag": true,
+        "side_curtain_airbag": false,
+        "lean": 1,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1.7
+       }
+      ],
+      "impact_t": 1.75,
+      "violations": [
+       {
+        "t": 2.75,
+        "type": "scene",
+        "severity": "major",
+        "what": "No seatbelt is visible in the first frames, then a two-strap, harness-like belt suddenly appears over both shoulders."
+       },
+       {
+        "t": 2.75,
+        "type": "anatomy",
+        "severity": "minor",
+        "what": "The dummy's body changes appearance. Before impact it wears a red T-shirt and has human-like skin arms; after impact it has a dummy suit with shoulder joint markings."
+       },
+       {
+        "t": 4.25,
+        "type": "anatomy",
+        "severity": "major",
+        "what": "The segmented neck stretches to about 1.5x its resting length while the head is near the airbag."
+       },
+       {
+        "t": 4.75,
+        "type": "anatomy",
+        "severity": "major",
+        "what": "During rebound the neck is stretched to about 1.7x its resting length, a long spring-like column, instead of a short rigid neck."
+       },
+       {
+        "t": 1.75,
+        "type": "scene",
+        "severity": "minor",
+        "what": "The impact comes late: the dummy only starts moving around 1.75 s and the airbag only by 2.25 s, instead of at 1 s."
+       },
+       {
+        "t": 3.75,
+        "type": "anatomy",
+        "severity": "minor",
+        "what": "The right arm swings across to the center screen, an odd limb motion for a frontal crash."
+       }
+      ],
+      "summary": "The car approaches the wall and the dummy starts moving around 1.75 s, later than planned. The steering-wheel airbag inflates by 2.25 s, the dummy lunges far forward into it with the pelvis kept in the seat, then rebounds upright, and the side curtains stay stowed. There are several problems: a shoulder harness appears out of nowhere at impact, the dummy's appearance changes from a shirt with human-like arms to a dummy suit, and the neck stretches well beyond its rigid resting length (about 1.5–1.7x) late in the clip."
+     },
+     "check": {
+      "checks": [
+       {
+        "id": "neck",
+        "label": "Neck stretch (physics allows ~1.4×)",
+        "hard": true,
+        "expected": "≤ 1.5× resting length",
+        "observed": "1.7×",
+        "pass": false
+       },
+       {
+        "id": "anatomy",
+        "label": "Body stays one solid body",
+        "hard": true,
+        "expected": "nothing detaches or passes through the car",
+        "observed": "The segmented neck stretches to about 1.5x its resting length while the head is near the airbag. (4.25s); During rebound the neck is stretched to about 1.7x its resting length, a long spring-like column, instead of a short rigid neck. (4.75s)",
+        "pass": false
+       },
+       {
+        "id": "scene",
+        "label": "Nothing important appears or vanishes",
+        "hard": true,
+        "expected": "same cabin, same objects",
+        "observed": "No seatbelt is visible in the first frames, then a two-strap, harness-like belt suddenly appears over both shoulders. (2.75s)",
+        "pass": false
+       },
+       {
+        "id": "airbag",
+        "label": "Frontal airbag",
+        "hard": true,
+        "expected": "fires",
+        "observed": "fires",
+        "pass": true
+       },
+       {
+        "id": "curtain",
+        "label": "Side curtain airbag (frontal crash)",
+        "hard": true,
+        "expected": "stays stowed",
+        "observed": "stowed",
+        "pass": true
+       },
+       {
+        "id": "lean",
+        "label": "How far the torso is thrown",
+        "hard": false,
+        "expected": "far (42 cm)",
+        "observed": "far",
+        "pass": true
+       },
+       {
+        "id": "head",
+        "label": "What the head hits",
+        "hard": false,
+        "expected": "airbag",
+        "observed": "airbag",
+        "pass": true
+       },
+       {
+        "id": "seat",
+        "label": "Pelvis stays in the seat",
+        "hard": false,
+        "expected": "stays in seat",
+        "observed": "stays in seat",
+        "pass": true
+       },
+       {
+        "id": "timing",
+        "label": "Impact time",
+        "hard": false,
+        "expected": "1.0 s",
+        "observed": "1.8 s",
+        "pass": true
+       }
+      ],
+      "agreement": 0.6666666666666666,
+      "verdict": "reject",
+      "perception": {
+       "headContact": "airbag",
+       "maxLean": 3,
+       "airbag": true,
+       "leftSeat": false,
+       "impactT": 1.75,
+       "neck": 1.7
+      },
+      "minor": [
+       "The dummy's body changes appearance. Before impact it wears a red T-shirt and has human-like skin arms; after impact it has a dummy suit with shoulder joint markings. (2.75s)",
+       "The impact comes late: the dummy only starts moving around 1.75 s and the airbag only by 2.25 s, instead of at 1 s. (1.75s)",
+       "The right arm swings across to the center screen, an odd limb motion for a frontal crash. (3.75s)"
+      ]
+     },
+     "genSeconds": 10.714
+    },
+    {
+     "round": 2,
+     "caption": "{\"video_style\":\"Raw crash-test footage inside a car cabin, one continuous static shot with no cuts, realistic documentary quality.\",\"lighting\":\"Bright overcast daylight through the windshield and side windows, neutral cool interior tones, no artificial grading.\",\"perspective_view\":\"Fixed camera mounted behind the driver seat, rear-left medium shot showing the seat back, dummy torso, steering wheel and windshield.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Crash-test dummy\",\"subject_attribute\":\"Red rigid crash-test dummy with a yellow-and-black circular marking on its head; the head sits close above the shoulders on a short, thick neck of fixed length. It wears one black three-point seatbelt, a single diagonal strap over the left shoulder plus a lap strap, fastened in every frame. Seated in the driver seat with both hands on the steering wheel.\"}],\"init_frame_visual_description\":\"Inside a Tesla Model 3 cabin, seen from behind the driver seat at rear-left. A red crash-test dummy with a yellow-and-black head marking sits upright, both hands gripping the steering wheel, its head close above its shoulders on a short neck. In this very first frame the single black three-point seatbelt is already fastened and clearly visible: one diagonal strap over the left shoulder across the chest and one lap strap across the pelvis; the right shoulder has no strap. The black leather seat back fills the left foreground. Through the windshield a flat concrete wall is close ahead, with a building and railing beyond under overcast daylight. The cabin is neutral grey and white; the dummy is still as the car travels at 56 km/h just before impact.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 1\",\"event_description\":\"The car moves forward at 56 km/h toward the concrete wall. The dummy sits upright, hands on the wheel, the single black belt over its left shoulder and lap, head close above the shoulders. No movement yet.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 1\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1\",\"action\":\"<|Subject1|> sits still and upright, hands on the wheel, single black belt over the left shoulder and lap.\"}]},{\"event_index\":1,\"time_range_sec\":\"1 to 5\",\"event_description\":\"Full frontal 56 km/h impact at 1 s. Only the steering-wheel frontal airbag fires; side curtain airbags stay stowed. The belt locks and holds the pelvis in the seat while the torso leans forward about 42 cm and the head hits the frontal airbag. The dummy stays one rigid body: its short neck only bends forward and back and keeps the same length as in the first frame; the head stays close to the shoulders at all times. Nothing detaches or passes through the car. The same single black belt over the left shoulder stays visible throughout; no other strap or object appears.\",\"camera_motion\":[{\"time_range_sec\":\"1 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"1 to 1.3\",\"action\":\"The cabin jolts; the frontal airbag inflates from the steering wheel; <|Subject1|>'s hands leave the wheel and the torso pitches forward as the single black belt locks taut and the pelvis stays seated.\"},{\"time_range_sec\":\"1.3 to 2.2\",\"action\":\"<|Subject1|>'s torso reaches its farthest lean, about 42 cm forward, and the head presses into the frontal airbag; the short neck bends but stays the same short length; side curtains remain stowed.\"},{\"time_range_sec\":\"2.2 to 3.2\",\"action\":\"<|Subject1|> rebounds back as the airbag deflates; the rigid torso returns toward the seatback with the head close above the shoulders, single belt still over the left shoulder.\"},{\"time_range_sec\":\"3.2 to 5\",\"action\":\"<|Subject1|> rests still against the seatback, upright, head sitting close on the shoulders on its short neck exactly as in the first frame, same single belt and same cabin.\"}]}],\"quality\":{\"video_quality\":\"Realistic crash-test footage, natural motion blur during impact, stable framing, consistent objects and constant dummy proportions in every frame\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+     "video": "/pan2/2026-12-13-19-25-47-2cbd/v1/fixed2/output.mp4",
+     "read": {
+      "frames": [
+       {
+        "t": 0.25,
+        "front_airbag": false,
+        "side_curtain_airbag": false,
+        "lean": 0,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1
+       },
+       {
+        "t": 0.75,
+        "front_airbag": false,
+        "side_curtain_airbag": false,
+        "lean": 0,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1
+       },
+       {
+        "t": 1.25,
+        "front_airbag": false,
+        "side_curtain_airbag": false,
+        "lean": 0,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1
+       },
+       {
+        "t": 1.75,
+        "front_airbag": false,
+        "side_curtain_airbag": false,
+        "lean": 0,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1
+       },
+       {
+        "t": 2.25,
+        "front_airbag": true,
+        "side_curtain_airbag": false,
+        "lean": 1,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1
+       },
+       {
+        "t": 2.75,
+        "front_airbag": true,
+        "side_curtain_airbag": false,
+        "lean": 2,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1.2
+       },
+       {
+        "t": 3.25,
+        "front_airbag": true,
+        "side_curtain_airbag": false,
+        "lean": 3,
+        "head_contact": "airbag",
+        "in_seat": true,
+        "neck_length_ratio": 1.3
+       },
+       {
+        "t": 3.75,
+        "front_airbag": true,
+        "side_curtain_airbag": false,
+        "lean": 3,
+        "head_contact": "airbag",
+        "in_seat": true,
+        "neck_length_ratio": 1.3
+       },
+       {
+        "t": 4.25,
+        "front_airbag": true,
+        "side_curtain_airbag": false,
+        "lean": 3,
+        "head_contact": "airbag",
+        "in_seat": true,
+        "neck_length_ratio": 1.35
+       },
+       {
+        "t": 4.75,
+        "front_airbag": true,
+        "side_curtain_airbag": false,
+        "lean": 2,
+        "head_contact": "airbag",
+        "in_seat": true,
+        "neck_length_ratio": 1.4
+       }
+      ],
+      "impact_t": 2.25,
+      "violations": [
+       {
+        "t": 2.75,
+        "type": "scene",
+        "severity": "major",
+        "what": "A shoulder seatbelt strap appears across the dummy's shoulder and back. It was not visible in the pre-crash frames, so the belt seems to materialize mid-crash."
+       },
+       {
+        "t": 2.25,
+        "type": "scene",
+        "severity": "minor",
+        "what": "Impact and airbag deployment happen around 2.25 s instead of the planned 1 s."
+       },
+       {
+        "t": 3.75,
+        "type": "anatomy",
+        "severity": "minor",
+        "what": "The hands stay rigidly locked on the wheel, and the right arm later reaches toward the screen during the forward lunge. Arm motion looks unnatural."
+       },
+       {
+        "t": 4.75,
+        "type": "scene",
+        "severity": "minor",
+        "what": "No clear rebound back into the seatback by the end of the clip. The dummy is still leaning forward."
+       }
+      ],
+      "summary": "The car shows a normal cruise until about 2.25 s, when the steering-wheel airbag inflates and the dummy pitches forward with the head flexing into the airbag. Neck exposure stays within normal flexion, and the dummy stays in the seat; side curtains never deploy. Problems: the shoulder belt seems to appear only after impact, the impact comes later than the planned 1 s, the arm motion is slightly odd, and the rebound into the seat is not clearly shown."
+     },
+     "check": {
+      "checks": [
+       {
+        "id": "neck",
+        "label": "Neck stretch (physics allows ~1.4×)",
+        "hard": true,
+        "expected": "≤ 1.5× resting length",
+        "observed": "1.4×",
+        "pass": true
+       },
+       {
+        "id": "anatomy",
+        "label": "Body stays one solid body",
+        "hard": true,
+        "expected": "nothing detaches or passes through the car",
+        "observed": "ok",
+        "pass": true
+       },
+       {
+        "id": "scene",
+        "label": "Nothing important appears or vanishes",
+        "hard": true,
+        "expected": "same cabin, same objects",
+        "observed": "A shoulder seatbelt strap appears across the dummy's shoulder and back. It was not visible in the pre-crash frames, so the belt seems to materialize mid-crash. (2.75s)",
+        "pass": false
+       },
+       {
+        "id": "airbag",
+        "label": "Frontal airbag",
+        "hard": true,
+        "expected": "fires",
+        "observed": "fires",
+        "pass": true
+       },
+       {
+        "id": "curtain",
+        "label": "Side curtain airbag (frontal crash)",
+        "hard": true,
+        "expected": "stays stowed",
+        "observed": "stowed",
+        "pass": true
+       },
+       {
+        "id": "lean",
+        "label": "How far the torso is thrown",
+        "hard": false,
+        "expected": "far (42 cm)",
+        "observed": "far",
+        "pass": true
+       },
+       {
+        "id": "head",
+        "label": "What the head hits",
+        "hard": false,
+        "expected": "airbag",
+        "observed": "airbag",
+        "pass": true
+       },
+       {
+        "id": "seat",
+        "label": "Pelvis stays in the seat",
+        "hard": false,
+        "expected": "stays in seat",
+        "observed": "stays in seat",
+        "pass": true
+       },
+       {
+        "id": "timing",
+        "label": "Impact time",
+        "hard": false,
+        "expected": "1.0 s",
+        "observed": "2.3 s",
+        "pass": false
+       }
+      ],
+      "agreement": 0.7777777777777778,
+      "verdict": "reject",
+      "perception": {
+       "headContact": "airbag",
+       "maxLean": 3,
+       "airbag": true,
+       "leftSeat": false,
+       "impactT": 2.25,
+       "neck": 1.4
+      },
+      "minor": [
+       "Impact and airbag deployment happen around 2.25 s instead of the planned 1 s. (2.25s)",
+       "The hands stay rigidly locked on the wheel, and the right arm later reaches toward the screen during the forward lunge. Arm motion looks unnatural. (3.75s)",
+       "No clear rebound back into the seatback by the end of the clip. The dummy is still leaning forward. (4.75s)"
+      ]
+     },
+     "genSeconds": 11.106
+    }
+   ],
+   "fixRound": 2,
+   "fix": {
+    "round": 2,
+    "caption": "{\"video_style\":\"Raw crash-test footage inside a car cabin, one continuous static shot with no cuts, realistic documentary quality.\",\"lighting\":\"Bright overcast daylight through the windshield and side windows, neutral cool interior tones, no artificial grading.\",\"perspective_view\":\"Fixed camera mounted behind the driver seat, rear-left medium shot showing the seat back, dummy torso, steering wheel and windshield.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"Crash-test dummy\",\"subject_attribute\":\"Red rigid crash-test dummy with a yellow-and-black circular marking on its head; the head sits close above the shoulders on a short, thick neck of fixed length. It wears one black three-point seatbelt, a single diagonal strap over the left shoulder plus a lap strap, fastened in every frame. Seated in the driver seat with both hands on the steering wheel.\"}],\"init_frame_visual_description\":\"Inside a Tesla Model 3 cabin, seen from behind the driver seat at rear-left. A red crash-test dummy with a yellow-and-black head marking sits upright, both hands gripping the steering wheel, its head close above its shoulders on a short neck. In this very first frame the single black three-point seatbelt is already fastened and clearly visible: one diagonal strap over the left shoulder across the chest and one lap strap across the pelvis; the right shoulder has no strap. The black leather seat back fills the left foreground. Through the windshield a flat concrete wall is close ahead, with a building and railing beyond under overcast daylight. The cabin is neutral grey and white; the dummy is still as the car travels at 56 km/h just before impact.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 1\",\"event_description\":\"The car moves forward at 56 km/h toward the concrete wall. The dummy sits upright, hands on the wheel, the single black belt over its left shoulder and lap, head close above the shoulders. No movement yet.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 1\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1\",\"action\":\"<|Subject1|> sits still and upright, hands on the wheel, single black belt over the left shoulder and lap.\"}]},{\"event_index\":1,\"time_range_sec\":\"1 to 5\",\"event_description\":\"Full frontal 56 km/h impact at 1 s. Only the steering-wheel frontal airbag fires; side curtain airbags stay stowed. The belt locks and holds the pelvis in the seat while the torso leans forward about 42 cm and the head hits the frontal airbag. The dummy stays one rigid body: its short neck only bends forward and back and keeps the same length as in the first frame; the head stays close to the shoulders at all times. Nothing detaches or passes through the car. The same single black belt over the left shoulder stays visible throughout; no other strap or object appears.\",\"camera_motion\":[{\"time_range_sec\":\"1 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"1 to 1.3\",\"action\":\"The cabin jolts; the frontal airbag inflates from the steering wheel; <|Subject1|>'s hands leave the wheel and the torso pitches forward as the single black belt locks taut and the pelvis stays seated.\"},{\"time_range_sec\":\"1.3 to 2.2\",\"action\":\"<|Subject1|>'s torso reaches its farthest lean, about 42 cm forward, and the head presses into the frontal airbag; the short neck bends but stays the same short length; side curtains remain stowed.\"},{\"time_range_sec\":\"2.2 to 3.2\",\"action\":\"<|Subject1|> rebounds back as the airbag deflates; the rigid torso returns toward the seatback with the head close above the shoulders, single belt still over the left shoulder.\"},{\"time_range_sec\":\"3.2 to 5\",\"action\":\"<|Subject1|> rests still against the seatback, upright, head sitting close on the shoulders on its short neck exactly as in the first frame, same single belt and same cabin.\"}]}],\"quality\":{\"video_quality\":\"Realistic crash-test footage, natural motion blur during impact, stable framing, consistent objects and constant dummy proportions in every frame\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+    "video": "/pan2/2026-12-13-19-25-47-2cbd/v1/fixed2/output.mp4",
+    "read": {
+     "frames": [
+      {
+       "t": 0.25,
+       "front_airbag": false,
+       "side_curtain_airbag": false,
+       "lean": 0,
+       "head_contact": "none",
+       "in_seat": true,
+       "neck_length_ratio": 1
+      },
+      {
+       "t": 0.75,
+       "front_airbag": false,
+       "side_curtain_airbag": false,
+       "lean": 0,
+       "head_contact": "none",
+       "in_seat": true,
+       "neck_length_ratio": 1
+      },
+      {
+       "t": 1.25,
+       "front_airbag": false,
+       "side_curtain_airbag": false,
+       "lean": 0,
+       "head_contact": "none",
+       "in_seat": true,
+       "neck_length_ratio": 1
+      },
+      {
+       "t": 1.75,
+       "front_airbag": false,
+       "side_curtain_airbag": false,
+       "lean": 0,
+       "head_contact": "none",
+       "in_seat": true,
+       "neck_length_ratio": 1
+      },
+      {
+       "t": 2.25,
+       "front_airbag": true,
+       "side_curtain_airbag": false,
+       "lean": 1,
+       "head_contact": "none",
+       "in_seat": true,
+       "neck_length_ratio": 1
+      },
+      {
+       "t": 2.75,
+       "front_airbag": true,
+       "side_curtain_airbag": false,
+       "lean": 2,
+       "head_contact": "none",
+       "in_seat": true,
+       "neck_length_ratio": 1.2
+      },
+      {
+       "t": 3.25,
+       "front_airbag": true,
+       "side_curtain_airbag": false,
+       "lean": 3,
+       "head_contact": "airbag",
+       "in_seat": true,
+       "neck_length_ratio": 1.3
+      },
+      {
+       "t": 3.75,
+       "front_airbag": true,
+       "side_curtain_airbag": false,
+       "lean": 3,
+       "head_contact": "airbag",
+       "in_seat": true,
+       "neck_length_ratio": 1.3
+      },
+      {
+       "t": 4.25,
+       "front_airbag": true,
+       "side_curtain_airbag": false,
+       "lean": 3,
+       "head_contact": "airbag",
+       "in_seat": true,
+       "neck_length_ratio": 1.35
+      },
+      {
+       "t": 4.75,
+       "front_airbag": true,
+       "side_curtain_airbag": false,
+       "lean": 2,
+       "head_contact": "airbag",
+       "in_seat": true,
+       "neck_length_ratio": 1.4
+      }
+     ],
+     "impact_t": 2.25,
+     "violations": [
+      {
+       "t": 2.75,
+       "type": "scene",
+       "severity": "major",
+       "what": "A shoulder seatbelt strap appears across the dummy's shoulder and back. It was not visible in the pre-crash frames, so the belt seems to materialize mid-crash."
+      },
+      {
+       "t": 2.25,
+       "type": "scene",
+       "severity": "minor",
+       "what": "Impact and airbag deployment happen around 2.25 s instead of the planned 1 s."
+      },
+      {
+       "t": 3.75,
+       "type": "anatomy",
+       "severity": "minor",
+       "what": "The hands stay rigidly locked on the wheel, and the right arm later reaches toward the screen during the forward lunge. Arm motion looks unnatural."
+      },
+      {
+       "t": 4.75,
+       "type": "scene",
+       "severity": "minor",
+       "what": "No clear rebound back into the seatback by the end of the clip. The dummy is still leaning forward."
+      }
+     ],
+     "summary": "The car shows a normal cruise until about 2.25 s, when the steering-wheel airbag inflates and the dummy pitches forward with the head flexing into the airbag. Neck exposure stays within normal flexion, and the dummy stays in the seat; side curtains never deploy. Problems: the shoulder belt seems to appear only after impact, the impact comes later than the planned 1 s, the arm motion is slightly odd, and the rebound into the seat is not clearly shown."
+    },
+    "check": {
+     "checks": [
+      {
+       "id": "neck",
+       "label": "Neck stretch (physics allows ~1.4×)",
+       "hard": true,
+       "expected": "≤ 1.5× resting length",
+       "observed": "1.4×",
+       "pass": true
+      },
+      {
+       "id": "anatomy",
+       "label": "Body stays one solid body",
+       "hard": true,
+       "expected": "nothing detaches or passes through the car",
+       "observed": "ok",
+       "pass": true
+      },
+      {
+       "id": "scene",
+       "label": "Nothing important appears or vanishes",
+       "hard": true,
+       "expected": "same cabin, same objects",
+       "observed": "A shoulder seatbelt strap appears across the dummy's shoulder and back. It was not visible in the pre-crash frames, so the belt seems to materialize mid-crash. (2.75s)",
+       "pass": false
+      },
+      {
+       "id": "airbag",
+       "label": "Frontal airbag",
+       "hard": true,
+       "expected": "fires",
+       "observed": "fires",
+       "pass": true
+      },
+      {
+       "id": "curtain",
+       "label": "Side curtain airbag (frontal crash)",
+       "hard": true,
+       "expected": "stays stowed",
+       "observed": "stowed",
+       "pass": true
+      },
+      {
+       "id": "lean",
+       "label": "How far the torso is thrown",
+       "hard": false,
+       "expected": "far (42 cm)",
+       "observed": "far",
+       "pass": true
+      },
+      {
+       "id": "head",
+       "label": "What the head hits",
+       "hard": false,
+       "expected": "airbag",
+       "observed": "airbag",
+       "pass": true
+      },
+      {
+       "id": "seat",
+       "label": "Pelvis stays in the seat",
+       "hard": false,
+       "expected": "stays in seat",
+       "observed": "stays in seat",
+       "pass": true
+      },
+      {
+       "id": "timing",
+       "label": "Impact time",
+       "hard": false,
+       "expected": "1.0 s",
+       "observed": "2.3 s",
+       "pass": false
+      }
+     ],
+     "agreement": 0.7777777777777778,
+     "verdict": "reject",
+     "perception": {
+      "headContact": "airbag",
+      "maxLean": 3,
+      "airbag": true,
+      "leftSeat": false,
+      "impactT": 2.25,
+      "neck": 1.4
+     },
+     "minor": [
+      "Impact and airbag deployment happen around 2.25 s instead of the planned 1 s. (2.25s)",
+      "The hands stay rigidly locked on the wheel, and the right arm later reaches toward the screen during the forward lunge. Arm motion looks unnatural. (3.75s)",
+      "No clear rebound back into the seatback by the end of the clip. The dummy is still leaning forward. (4.75s)"
+     ]
+    },
+    "genSeconds": 11.106
+   }
+  },
+  {
+   "i": 2,
+   "seed": 1274,
+   "prompt": "Inside a Tesla Model 3 during a 56 km/h frontal crash into a concrete wall, filmed by a camera fixed behind the driver seat. A red crash-test dummy wearing a seatbelt sits in the driver seat holding the steering wheel. At 1 second the car hits the wall: the whole cabin jolts, the dummy is thrown forward, the steering-wheel airbag inflates in front of the dummy and the head sinks into it, the seatbelt locks across the chest and holds the pelvis in the seat, then the body rebounds into the seat. The dummy stays one solid body with a short rigid neck. Static camera mounted to the car, no cuts.",
+   "status": "error",
+   "error": "submit 429: {\"burst\":3,\"current\":200,\"error\":\"quota_exceeded\",\"limit\":200,\"message\":\"quota exceeded: sessions_per_minute for model \\\"reactor/fast-pan2\\\" (limit=200 per minute, burst=3 back-to-back)\",\"model\":\"reactor/fast-pan2\",\"quota_type\":\"sessions_per_minute\",\"retry_after_seconds\":1}"
+  },
+  {
+   "i": 3,
+   "seed": 1411,
+   "prompt": "Inside a Tesla Model 3 during a 56 km/h frontal crash into a concrete wall, filmed by a camera fixed behind the driver seat. A red crash-test dummy wearing a seatbelt sits in the driver seat holding the steering wheel. At 1 second the car hits the wall: the whole cabin jolts, the dummy is thrown forward, the steering-wheel airbag inflates in front of the dummy and the head sinks into it, the seatbelt locks across the chest and holds the pelvis in the seat, then the body rebounds into the seat. The dummy stays one solid body with a short rigid neck. Static camera mounted to the car, no cuts.",
+   "status": "rejected",
+   "video": "/pan2/2026-12-13-19-25-47-2cbd/v3/output.mp4",
+   "genSeconds": 16.235,
+   "caption": "{\"video_style\":\"Realistic crash-test footage, one continuous static shot from a camera rigidly bolted inside the cabin, no cuts or edits.\",\"lighting\":\"Bright overcast daylight streaming through the windshield and side glass, evenly illuminating the cabin interior with soft neutral shadows.\",\"perspective_view\":\"Camera fixed behind and slightly above the driver seat, looking forward over the black leather headrest at the driver, steering wheel, windshield and the concrete wall ahead.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"crash-test dummy\",\"subject_attribute\":\"Red-bodied crash-test dummy with a yellow-and-black circular marking on the side of its head, short rigid neck, wearing a black seatbelt across the chest and lap.\"}],\"init_frame_visual_description\":\"Interior of a Tesla Model 3 cabin viewed from behind the driver seat. A red crash-test dummy sits upright in the driver seat, both hands gripping the black steering wheel at roughly the ten-and-two positions. The dummy's head is level, facing forward through the windshield. A black seatbelt crosses the dummy's chest diagonally from the left shoulder. The black leather headrest of the driver seat fills the lower-left foreground. Through the windshield a flat grey concrete wall is visible ahead, with a white building and dark railing in the background under overcast daylight. The cabin is still and steady.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 1\",\"event_description\":\"The cabin is steady. The dummy sits upright in the driver seat, hands on the steering wheel, head facing forward. The concrete wall ahead grows slightly larger as the car approaches at speed.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 1\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1\",\"action\":\"<|Subject1|> sits upright gripping the steering wheel, head level and facing forward.\"}]},{\"event_index\":1,\"time_range_sec\":\"1 to 5\",\"event_description\":\"The car strikes the concrete wall. The entire cabin jolts violently forward. The dummy is thrown forward from the seat back, torso pitching toward the steering wheel. The steering-wheel airbag deploys instantly, inflating as a white cushion in front of the dummy. The dummy's head drives into the airbag and sinks into it. The seatbelt locks taut across the chest, restraining the upper torso while the pelvis remains seated. The body then rebounds backward into the seat back as the airbag begins to deflate. The dummy remains one solid rigid body throughout with no limb separation.\",\"camera_motion\":[{\"time_range_sec\":\"1 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"1 to 1.5\",\"action\":\"<|Subject1|> is thrown forward as the cabin jolts; torso pitches toward the steering wheel.\"},{\"time_range_sec\":\"1 to 1.5\",\"action\":\"The steering-wheel airbag deploys and inflates to a white cushion in front of the dummy.\"},{\"time_range_sec\":\"1.5 to 2.5\",\"action\":\"<|Subject1|> head sinks into the inflated airbag; seatbelt locks taut across the chest restraining the torso.\"},{\"time_range_sec\":\"2.5 to 5\",\"action\":\"<|Subject1|> body rebounds backward into the seat back; airbag begins deflating; seatbelt remains locked across the chest.\"}]}],\"quality\":{\"video_quality\":\"Sharp realistic crash-test footage with natural motion blur during the impact phase\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+   "read": {
+    "frames": [
+     {
+      "t": 0.25,
+      "front_airbag": false,
+      "side_curtain_airbag": false,
+      "lean": 0,
+      "head_contact": "none",
+      "in_seat": true,
+      "neck_length_ratio": 1
+     },
+     {
+      "t": 0.75,
+      "front_airbag": false,
+      "side_curtain_airbag": false,
+      "lean": 0,
+      "head_contact": "none",
+      "in_seat": true,
+      "neck_length_ratio": 1
+     },
+     {
+      "t": 1.25,
+      "front_airbag": false,
+      "side_curtain_airbag": false,
+      "lean": 0,
+      "head_contact": "none",
+      "in_seat": true,
+      "neck_length_ratio": 1
+     },
+     {
+      "t": 1.75,
+      "front_airbag": true,
+      "side_curtain_airbag": false,
+      "lean": 1,
+      "head_contact": "none",
+      "in_seat": true,
+      "neck_length_ratio": 1
+     },
+     {
+      "t": 2.25,
+      "front_airbag": true,
+      "side_curtain_airbag": true,
+      "lean": 2,
+      "head_contact": "airbag",
+      "in_seat": true,
+      "neck_length_ratio": 1
+     },
+     {
+      "t": 2.75,
+      "front_airbag": true,
+      "side_curtain_airbag": true,
+      "lean": 3,
+      "head_contact": "airbag",
+      "in_seat": true,
+      "neck_length_ratio": 1.1
+     },
+     {
+      "t": 3.25,
+      "front_airbag": true,
+      "side_curtain_airbag": true,
+      "lean": 3,
+      "head_contact": "airbag",
+      "in_seat": true,
+      "neck_length_ratio": 1.1
+     },
+     {
+      "t": 3.75,
+      "front_airbag": true,
+      "side_curtain_airbag": true,
+      "lean": 2,
+      "head_contact": "airbag",
+      "in_seat": true,
+      "neck_length_ratio": 1.2
+     },
+     {
+      "t": 4.25,
+      "front_airbag": true,
+      "side_curtain_airbag": true,
+      "lean": 1,
+      "head_contact": "none",
+      "in_seat": true,
+      "neck_length_ratio": 1.2
+     },
+     {
+      "t": 4.75,
+      "front_airbag": true,
+      "side_curtain_airbag": true,
+      "lean": 1,
+      "head_contact": "none",
+      "in_seat": true,
+      "neck_length_ratio": 1.2
+     }
+    ],
+    "impact_t": 1.25,
+    "violations": [
+     {
+      "t": 2.25,
+      "type": "scene",
+      "severity": "major",
+      "what": "Side curtain airbag appears along the side window and stays deployed, although the plan says the curtains stay stowed in this frontal crash."
+     },
+     {
+      "t": 2.25,
+      "type": "anatomy",
+      "severity": "major",
+      "what": "Dummy's body changes. The short-sleeve red shirt becomes a padded red jacket or vest, and the head turns into a helmet-like shape."
+     },
+     {
+      "t": 2.75,
+      "type": "scene",
+      "severity": "major",
+      "what": "Seatbelt suddenly appears across the shoulder and chest. No belt was visible on the dummy in the earlier frames."
+     },
+     {
+      "t": 2.75,
+      "type": "anatomy",
+      "severity": "minor",
+      "what": "A white label patch appears on the dummy's back and the torso shape changes between frames."
+     },
+     {
+      "t": 1.75,
+      "type": "scene",
+      "severity": "minor",
+      "what": "The airbag is fully inflated before the dummy shows any visible forward motion. There is no visible cabin jolt at impact."
+     }
+    ],
+    "summary": "Pre-impact frames are consistent. Impact shows around 1.25 s through the windshield view, and the frontal airbag is fully inflated by 1.75 s. The dummy leans forward, its head sinks into the airbag (far lean at about 2.75–3.25 s), and it then rebounds toward the seat. The pelvis stays in the seat and the neck stays near resting length. Major problems: a side curtain airbag deploys against the plan, a seatbelt appears from nowhere mid-crash, and the dummy's clothing and head morph into a different look."
+   },
+   "check": {
+    "checks": [
+     {
+      "id": "neck",
+      "label": "Neck stretch (physics allows ~1.4×)",
+      "hard": true,
+      "expected": "≤ 1.5× resting length",
+      "observed": "1.2×",
+      "pass": true
+     },
+     {
+      "id": "anatomy",
+      "label": "Body stays one solid body",
+      "hard": true,
+      "expected": "nothing detaches or passes through the car",
+      "observed": "Dummy's body changes. The short-sleeve red shirt becomes a padded red jacket or vest, and the head turns into a helmet-like shape. (2.25s)",
+      "pass": false
+     },
+     {
+      "id": "scene",
+      "label": "Nothing important appears or vanishes",
+      "hard": true,
+      "expected": "same cabin, same objects",
+      "observed": "Side curtain airbag appears along the side window and stays deployed, although the plan says the curtains stay stowed in this frontal crash. (2.25s); Seatbelt suddenly appears across the shoulder and chest. No belt was visible on the dummy in the earlier frames. (2.75s)",
+      "pass": false
+     },
+     {
+      "id": "airbag",
+      "label": "Frontal airbag",
+      "hard": true,
+      "expected": "fires",
+      "observed": "fires",
+      "pass": true
+     },
+     {
+      "id": "curtain",
+      "label": "Side curtain airbag (frontal crash)",
+      "hard": true,
+      "expected": "stays stowed",
+      "observed": "deployed",
+      "pass": false
+     },
+     {
+      "id": "lean",
+      "label": "How far the torso is thrown",
+      "hard": false,
+      "expected": "far (42 cm)",
+      "observed": "far",
+      "pass": true
+     },
+     {
+      "id": "head",
+      "label": "What the head hits",
+      "hard": false,
+      "expected": "airbag",
+      "observed": "airbag",
+      "pass": true
+     },
+     {
+      "id": "seat",
+      "label": "Pelvis stays in the seat",
+      "hard": false,
+      "expected": "stays in seat",
+      "observed": "stays in seat",
+      "pass": true
+     },
+     {
+      "id": "timing",
+      "label": "Impact time",
+      "hard": false,
+      "expected": "1.0 s",
+      "observed": "1.3 s",
+      "pass": true
+     }
+    ],
+    "agreement": 0.6666666666666666,
+    "verdict": "reject",
+    "perception": {
+     "headContact": "airbag",
+     "maxLean": 3,
+     "airbag": true,
+     "leftSeat": false,
+     "impactT": 1.25,
+     "neck": 1.2
+    },
+    "minor": [
+     "A white label patch appears on the dummy's back and the torso shape changes between frames. (2.75s)",
+     "The airbag is fully inflated before the dummy shows any visible forward motion. There is no visible cabin jolt at impact. (1.75s)"
+    ]
+   },
+   "fixes": [
+    {
+     "round": 1,
+     "caption": "{\"video_style\":\"Realistic crash-test footage, one continuous static shot from a camera rigidly bolted inside the cabin, no cuts or edits.\",\"lighting\":\"Bright overcast daylight streaming through the windshield and side glass, evenly illuminating the cabin interior with soft neutral shadows.\",\"perspective_view\":\"Camera fixed behind and slightly above the driver seat, looking forward over the black leather headrest at the driver, steering wheel, windshield, side window and the concrete wall ahead.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"crash-test dummy\",\"subject_attribute\":\"Rigid red crash-test dummy in a fitted short-sleeve red shirt, smooth rounded red head with a yellow-and-black circular marking on its side, short rigid neck. Its appearance never changes: no jacket, vest or helmet ever appears. A black seatbelt is clearly visible across its chest and lap in every frame.\"}],\"init_frame_visual_description\":\"Interior of a Tesla Model 3 cabin viewed from behind the driver seat. A red crash-test dummy in a short-sleeve red shirt sits upright in the driver seat, both hands on the black steering wheel at ten-and-two. Its smooth rounded head is level, facing forward. A black seatbelt is clearly visible running diagonally from the left shoulder across the chest and across the lap. The black leather headrest fills the lower-left foreground. The side window is clear glass with the curtain airbag stowed and hidden in the roof trim. Through the windshield a flat grey concrete wall is ahead, with a white building and dark railing beyond under overcast daylight.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 1\",\"event_description\":\"The cabin is steady. The belted dummy sits upright, hands on the wheel, head forward. The seatbelt is visible across chest and lap. The concrete wall grows slightly larger as the car approaches at 56 km/h. Side window clear, no airbags deployed.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 1\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1\",\"action\":\"<|Subject1|> sits upright gripping the steering wheel, seatbelt visible across chest and lap, head level and facing forward.\"}]},{\"event_index\":1,\"time_range_sec\":\"1 to 5\",\"event_description\":\"Full frontal impact into the concrete wall at 56 km/h. The cabin jolts forward. Only the steering-wheel frontal airbag fires, inflating as a white cushion. The side curtain airbags stay stowed for the whole clip; the side window stays clear glass. The dummy's torso pitches forward about 42 cm into a far lean and its head hits the frontal airbag. The same seatbelt, visible from the start, locks taut across chest and lap and keeps the pelvis seated. The dummy is one rigid body: its short neck only bends and never lengthens, no limb detaches, nothing passes through the car, and its red short-sleeve shirt and rounded head keep the same shape and look. It then rebounds back into the seat as the frontal airbag deflates.\",\"camera_motion\":[{\"time_range_sec\":\"1 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"1 to 1.5\",\"action\":\"Cabin jolts; the steering-wheel frontal airbag fires and inflates to a white cushion; side curtain airbags stay stowed and the side window stays clear.\"},{\"time_range_sec\":\"1 to 1.5\",\"action\":\"<|Subject1|> torso pitches forward toward the wheel while the visible seatbelt locks taut and the pelvis stays in the seat.\"},{\"time_range_sec\":\"1.5 to 2.5\",\"action\":\"<|Subject1|> reaches a far lean, torso about 42 cm forward; its head hits and sinks into the frontal airbag; the short neck bends but does not stretch; shirt and head shape unchanged.\"},{\"time_range_sec\":\"2.5 to 5\",\"action\":\"<|Subject1|> rebounds backward into the seat back as one rigid body; the frontal airbag deflates; the seatbelt stays across chest and lap; side curtain airbags remain stowed.\"}]}],\"quality\":{\"video_quality\":\"Sharp realistic crash-test footage with natural motion blur during the impact phase\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+     "video": "/pan2/2026-12-13-19-25-47-2cbd/v3/fixed/output.mp4",
+     "read": {
+      "frames": [
+       {
+        "t": 0.25,
+        "front_airbag": false,
+        "side_curtain_airbag": false,
+        "lean": 0,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1
+       },
+       {
+        "t": 0.75,
+        "front_airbag": false,
+        "side_curtain_airbag": false,
+        "lean": 0,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1
+       },
+       {
+        "t": 1.25,
+        "front_airbag": true,
+        "side_curtain_airbag": false,
+        "lean": 0,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1
+       },
+       {
+        "t": 1.75,
+        "front_airbag": true,
+        "side_curtain_airbag": false,
+        "lean": 1,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1
+       },
+       {
+        "t": 2.25,
+        "front_airbag": true,
+        "side_curtain_airbag": false,
+        "lean": 2,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1.2
+       },
+       {
+        "t": 2.75,
+        "front_airbag": true,
+        "side_curtain_airbag": true,
+        "lean": 3,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1.4
+       },
+       {
+        "t": 3.25,
+        "front_airbag": true,
+        "side_curtain_airbag": true,
+        "lean": 3,
+        "head_contact": "steering_wheel",
+        "in_seat": true,
+        "neck_length_ratio": 1.4
+       },
+       {
+        "t": 3.75,
+        "front_airbag": true,
+        "side_curtain_airbag": true,
+        "lean": 3,
+        "head_contact": "steering_wheel",
+        "in_seat": true,
+        "neck_length_ratio": 1.3
+       },
+       {
+        "t": 4.25,
+        "front_airbag": true,
+        "side_curtain_airbag": true,
+        "lean": 2,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1.2
+       },
+       {
+        "t": 4.75,
+        "front_airbag": false,
+        "side_curtain_airbag": false,
+        "lean": 1,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1
+       }
+      ],
+      "impact_t": 1.25,
+      "violations": [
+       {
+        "t": 1.25,
+        "type": "scene",
+        "severity": "minor",
+        "what": "The white airbag inflates from the dash to the right of the steering wheel instead of from the wheel hub. The hub and Tesla logo stay visible, so no bag inflates in front of the dummy's face."
+       },
+       {
+        "t": 2.75,
+        "type": "scene",
+        "severity": "major",
+        "what": "A side curtain airbag deploys along the left window during a frontal crash, where it should stay stowed."
+       },
+       {
+        "t": 3.25,
+        "type": "scene",
+        "severity": "minor",
+        "what": "The head drops onto the steering-wheel rim instead of sinking into an airbag cushion."
+       },
+       {
+        "t": 4.75,
+        "type": "scene",
+        "severity": "major",
+        "what": "The front airbag and the side curtain both vanish completely. No deflated fabric is left and the wheel hub looks intact, as if nothing had deployed."
+       }
+      ],
+      "summary": "The dummy sits still until about 1.25 s. A white airbag then appears, but it inflates from the dashboard beside the wheel, not from the wheel hub. The dummy leans far forward, with the head turning and dropping toward the wheel rim around 2.75–3.75 s; the neck stretches to about 1.4x, which is within the allowed range. The dummy then rebounds into the seat, and the belt keeps the pelvis seated throughout. Errors: a side curtain airbag wrongly deploys on the left window, the head reaches the wheel rim rather than an airbag, and by 4.75 s every airbag has vanished without trace."
+     },
+     "check": {
+      "checks": [
+       {
+        "id": "neck",
+        "label": "Neck stretch (physics allows ~1.4×)",
+        "hard": true,
+        "expected": "≤ 1.5× resting length",
+        "observed": "1.4×",
+        "pass": true
+       },
+       {
+        "id": "anatomy",
+        "label": "Body stays one solid body",
+        "hard": true,
+        "expected": "nothing detaches or passes through the car",
+        "observed": "ok",
+        "pass": true
+       },
+       {
+        "id": "scene",
+        "label": "Nothing important appears or vanishes",
+        "hard": true,
+        "expected": "same cabin, same objects",
+        "observed": "A side curtain airbag deploys along the left window during a frontal crash, where it should stay stowed. (2.75s); The front airbag and the side curtain both vanish completely. No deflated fabric is left and the wheel hub looks intact, as if nothing had deployed. (4.75s)",
+        "pass": false
+       },
+       {
+        "id": "airbag",
+        "label": "Frontal airbag",
+        "hard": true,
+        "expected": "fires",
+        "observed": "fires",
+        "pass": true
+       },
+       {
+        "id": "curtain",
+        "label": "Side curtain airbag (frontal crash)",
+        "hard": true,
+        "expected": "stays stowed",
+        "observed": "deployed",
+        "pass": false
+       },
+       {
+        "id": "lean",
+        "label": "How far the torso is thrown",
+        "hard": false,
+        "expected": "far (42 cm)",
+        "observed": "far",
+        "pass": true
+       },
+       {
+        "id": "head",
+        "label": "What the head hits",
+        "hard": false,
+        "expected": "airbag",
+        "observed": "steering wheel",
+        "pass": false
+       },
+       {
+        "id": "seat",
+        "label": "Pelvis stays in the seat",
+        "hard": false,
+        "expected": "stays in seat",
+        "observed": "stays in seat",
+        "pass": true
+       },
+       {
+        "id": "timing",
+        "label": "Impact time",
+        "hard": false,
+        "expected": "1.0 s",
+        "observed": "1.3 s",
+        "pass": true
+       }
+      ],
+      "agreement": 0.6666666666666666,
+      "verdict": "reject",
+      "perception": {
+       "headContact": "steering_wheel",
+       "maxLean": 3,
+       "airbag": true,
+       "leftSeat": false,
+       "impactT": 1.25,
+       "neck": 1.4
+      },
+      "minor": [
+       "The white airbag inflates from the dash to the right of the steering wheel instead of from the wheel hub. The hub and Tesla logo stay visible, so no bag inflates in front of the dummy's face. (1.25s)",
+       "The head drops onto the steering-wheel rim instead of sinking into an airbag cushion. (3.25s)"
+      ]
+     },
+     "genSeconds": 11.268
+    },
+    {
+     "round": 2,
+     "caption": "{\"video_style\":\"Realistic crash-test footage, one continuous static shot from a camera rigidly bolted inside the cabin, no cuts or edits.\",\"lighting\":\"Bright overcast daylight through the windshield and side glass, evenly lighting the cabin with soft neutral shadows.\",\"perspective_view\":\"Camera fixed behind and slightly above the driver seat, looking forward over the black leather headrest at the driver, steering wheel, windshield, left side.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"crash-test dummy\",\"subject_attribute\":\"Rigid red crash-test dummy in a fitted short-sleeve red shirt, smooth rounded red head with a yellow-and-black circular marking on its side, short rigid neck. Its appearance never changes. A black seatbelt is visible across its chest and lap in every frame.\"}],\"init_frame_visual_description\":\"Tesla Model 3 cabin seen from behind the driver seat. A red crash-test dummy in a short-sleeve red shirt sits upright in the driver seat, hands on the black steering wheel at ten-and-two, head level and facing forward. A black seatbelt runs diagonally from the left shoulder across the chest and across the lap. The black leather headrest fills the lower-left foreground. The left side window is clear glass; the roof trim above it is closed and intact. Through the windshield a flat grey concrete wall is ahead, with a white building and dark railing beyond.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 1\",\"event_description\":\"Steady cabin. The belted dummy sits upright, hands on the wheel. The concrete wall grows slightly larger as the car approaches at 56 km/h. No airbags deployed; left window clear.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 1\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1\",\"action\":\"<|Subject1|> sits upright gripping the wheel, seatbelt across chest and lap, head facing forward.\"}]},{\"event_index\":1,\"time_range_sec\":\"1 to 2.5\",\"event_description\":\"Full frontal impact into the wall at 56 km/h. This is a frontal crash: only the steering-wheel frontal airbag fires and fully inflates into a large white cushion covering the wheel before the head arrives. The side curtain airbag stays stowed in the closed.\",\"camera_motion\":[{\"time_range_sec\":\"1 to 2.5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"1 to 1.5\",\"action\":\"Cabin jolts; the frontal airbag bursts from the wheel hub and fully inflates into a white cushion; side curtain airbag stays stowed, left window clear.\"},{\"time_range_sec\":\"1 to 1.5\",\"action\":\"<|Subject1|> torso pitches forward while the seatbelt locks taut across chest and lap and the pelvis stays seated.\"},{\"time_range_sec\":\"1.5 to 2.5\",\"action\":\"<|Subject1|> reaches a far lean, torso about 42 cm forward; its head hits and sinks into the white airbag cushion, not the steering wheel; the short neck bends but does not stretch.\"}]},{\"event_index\":2,\"time_range_sec\":\"2.5 to 5\",\"event_description\":\"The dummy rebounds back into the seat as one rigid body. The frontal airbag slowly deflates but its white fabric stays visible, hanging limp from the opened wheel hub until the end of the clip; it never vanishes. The side curtain airbag stays stowed the whole.\",\"camera_motion\":[{\"time_range_sec\":\"2.5 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"2.5 to 4\",\"action\":\"<|Subject1|> rebounds backward into the seat back as one rigid body; neck only bends; shirt and head unchanged.\"},{\"time_range_sec\":\"2.5 to 5\",\"action\":\"The frontal airbag deflates into crumpled white fabric draped over the opened wheel hub, remaining visible through 5 s; side curtain airbag stays stowed, left window clear.\"},{\"time_range_sec\":\"4 to 5\",\"action\":\"<|Subject1|> settles upright in the seat, seatbelt across chest and lap.\"}]}],\"quality\":{\"video_quality\":\"Sharp realistic crash-test footage with natural motion blur during the impact phase\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+     "video": "/pan2/2026-12-13-19-25-47-2cbd/v3/fixed2/output.mp4",
+     "read": {
+      "frames": [
+       {
+        "t": 0.25,
+        "front_airbag": false,
+        "side_curtain_airbag": false,
+        "lean": 0,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1
+       },
+       {
+        "t": 0.75,
+        "front_airbag": false,
+        "side_curtain_airbag": false,
+        "lean": 0,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1
+       },
+       {
+        "t": 1.25,
+        "front_airbag": false,
+        "side_curtain_airbag": false,
+        "lean": 1,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1
+       },
+       {
+        "t": 1.75,
+        "front_airbag": true,
+        "side_curtain_airbag": false,
+        "lean": 1,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1.05
+       },
+       {
+        "t": 2.25,
+        "front_airbag": true,
+        "side_curtain_airbag": true,
+        "lean": 2,
+        "head_contact": "airbag",
+        "in_seat": true,
+        "neck_length_ratio": 1.3
+       },
+       {
+        "t": 2.75,
+        "front_airbag": true,
+        "side_curtain_airbag": true,
+        "lean": 3,
+        "head_contact": "airbag",
+        "in_seat": true,
+        "neck_length_ratio": 1.3
+       },
+       {
+        "t": 3.25,
+        "front_airbag": true,
+        "side_curtain_airbag": true,
+        "lean": 3,
+        "head_contact": "airbag",
+        "in_seat": true,
+        "neck_length_ratio": 1.3
+       },
+       {
+        "t": 3.75,
+        "front_airbag": true,
+        "side_curtain_airbag": true,
+        "lean": 2,
+        "head_contact": "airbag",
+        "in_seat": true,
+        "neck_length_ratio": 1.4
+       },
+       {
+        "t": 4.25,
+        "front_airbag": true,
+        "side_curtain_airbag": true,
+        "lean": 1,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1.3
+       },
+       {
+        "t": 4.75,
+        "front_airbag": true,
+        "side_curtain_airbag": true,
+        "lean": 1,
+        "head_contact": "none",
+        "in_seat": true,
+        "neck_length_ratio": 1.1
+       }
+      ],
+      "impact_t": 1.25,
+      "violations": [
+       {
+        "t": 2.25,
+        "type": "scene",
+        "severity": "major",
+        "what": "Side curtain airbag deploys along the left window in a frontal crash where the plan says it should stay stowed; it remains visible through the end of the clip."
+       },
+       {
+        "t": 1.75,
+        "type": "scene",
+        "severity": "minor",
+        "what": "Front airbag is already fully inflated while the dummy has barely moved forward, so the deployment timing looks abrupt."
+       },
+       {
+        "t": 2.75,
+        "type": "anatomy",
+        "severity": "minor",
+        "what": "The head slides to the left edge of the airbag and wraps around it rather than sinking centrally into it."
+       }
+      ],
+      "summary": "The cabin is calm until about 1.25 s, when the view jolts. By 1.75 s the steering-wheel airbag is fully inflated. The dummy lurches forward, reaches a far lean with its head pressed into the airbag at 2.75–3.25 s, then rebounds back into the seat by 4.75 s, with the pelvis staying in the seat throughout. The neck flexes within the normal range (up to about 1.4x) and the dummy stays intact. The main error is a left side curtain airbag that deploys from 2.25 s onward, which contradicts the frontal-crash plan."
+     },
+     "check": {
+      "checks": [
+       {
+        "id": "neck",
+        "label": "Neck stretch (physics allows ~1.4×)",
+        "hard": true,
+        "expected": "≤ 1.5× resting length",
+        "observed": "1.4×",
+        "pass": true
+       },
+       {
+        "id": "anatomy",
+        "label": "Body stays one solid body",
+        "hard": true,
+        "expected": "nothing detaches or passes through the car",
+        "observed": "ok",
+        "pass": true
+       },
+       {
+        "id": "scene",
+        "label": "Nothing important appears or vanishes",
+        "hard": true,
+        "expected": "same cabin, same objects",
+        "observed": "Side curtain airbag deploys along the left window in a frontal crash where the plan says it should stay stowed; it remains visible through the end of the clip. (2.25s)",
+        "pass": false
+       },
+       {
+        "id": "airbag",
+        "label": "Frontal airbag",
+        "hard": true,
+        "expected": "fires",
+        "observed": "fires",
+        "pass": true
+       },
+       {
+        "id": "curtain",
+        "label": "Side curtain airbag (frontal crash)",
+        "hard": true,
+        "expected": "stays stowed",
+        "observed": "deployed",
+        "pass": false
+       },
+       {
+        "id": "lean",
+        "label": "How far the torso is thrown",
+        "hard": false,
+        "expected": "far (42 cm)",
+        "observed": "far",
+        "pass": true
+       },
+       {
+        "id": "head",
+        "label": "What the head hits",
+        "hard": false,
+        "expected": "airbag",
+        "observed": "airbag",
+        "pass": true
+       },
+       {
+        "id": "seat",
+        "label": "Pelvis stays in the seat",
+        "hard": false,
+        "expected": "stays in seat",
+        "observed": "stays in seat",
+        "pass": true
+       },
+       {
+        "id": "timing",
+        "label": "Impact time",
+        "hard": false,
+        "expected": "1.0 s",
+        "observed": "1.3 s",
+        "pass": true
+       }
+      ],
+      "agreement": 0.7777777777777778,
+      "verdict": "reject",
+      "perception": {
+       "headContact": "airbag",
+       "maxLean": 3,
+       "airbag": true,
+       "leftSeat": false,
+       "impactT": 1.25,
+       "neck": 1.4
+      },
+      "minor": [
+       "Front airbag is already fully inflated while the dummy has barely moved forward, so the deployment timing looks abrupt. (1.75s)",
+       "The head slides to the left edge of the airbag and wraps around it rather than sinking centrally into it. (2.75s)"
+      ]
+     },
+     "genSeconds": 11.056
+    }
+   ],
+   "fixRound": 2,
+   "fix": {
+    "round": 2,
+    "caption": "{\"video_style\":\"Realistic crash-test footage, one continuous static shot from a camera rigidly bolted inside the cabin, no cuts or edits.\",\"lighting\":\"Bright overcast daylight through the windshield and side glass, evenly lighting the cabin with soft neutral shadows.\",\"perspective_view\":\"Camera fixed behind and slightly above the driver seat, looking forward over the black leather headrest at the driver, steering wheel, windshield, left side.\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"crash-test dummy\",\"subject_attribute\":\"Rigid red crash-test dummy in a fitted short-sleeve red shirt, smooth rounded red head with a yellow-and-black circular marking on its side, short rigid neck. Its appearance never changes. A black seatbelt is visible across its chest and lap in every frame.\"}],\"init_frame_visual_description\":\"Tesla Model 3 cabin seen from behind the driver seat. A red crash-test dummy in a short-sleeve red shirt sits upright in the driver seat, hands on the black steering wheel at ten-and-two, head level and facing forward. A black seatbelt runs diagonally from the left shoulder across the chest and across the lap. The black leather headrest fills the lower-left foreground. The left side window is clear glass; the roof trim above it is closed and intact. Through the windshield a flat grey concrete wall is ahead, with a white building and dark railing beyond.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 1\",\"event_description\":\"Steady cabin. The belted dummy sits upright, hands on the wheel. The concrete wall grows slightly larger as the car approaches at 56 km/h. No airbags deployed; left window clear.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 1\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 1\",\"action\":\"<|Subject1|> sits upright gripping the wheel, seatbelt across chest and lap, head facing forward.\"}]},{\"event_index\":1,\"time_range_sec\":\"1 to 2.5\",\"event_description\":\"Full frontal impact into the wall at 56 km/h. This is a frontal crash: only the steering-wheel frontal airbag fires and fully inflates into a large white cushion covering the wheel before the head arrives. The side curtain airbag stays stowed in the closed.\",\"camera_motion\":[{\"time_range_sec\":\"1 to 2.5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"1 to 1.5\",\"action\":\"Cabin jolts; the frontal airbag bursts from the wheel hub and fully inflates into a white cushion; side curtain airbag stays stowed, left window clear.\"},{\"time_range_sec\":\"1 to 1.5\",\"action\":\"<|Subject1|> torso pitches forward while the seatbelt locks taut across chest and lap and the pelvis stays seated.\"},{\"time_range_sec\":\"1.5 to 2.5\",\"action\":\"<|Subject1|> reaches a far lean, torso about 42 cm forward; its head hits and sinks into the white airbag cushion, not the steering wheel; the short neck bends but does not stretch.\"}]},{\"event_index\":2,\"time_range_sec\":\"2.5 to 5\",\"event_description\":\"The dummy rebounds back into the seat as one rigid body. The frontal airbag slowly deflates but its white fabric stays visible, hanging limp from the opened wheel hub until the end of the clip; it never vanishes. The side curtain airbag stays stowed the whole.\",\"camera_motion\":[{\"time_range_sec\":\"2.5 to 5\",\"camera_motion\":[\"static\"]}],\"contained_actions\":[{\"time_range_sec\":\"2.5 to 4\",\"action\":\"<|Subject1|> rebounds backward into the seat back as one rigid body; neck only bends; shirt and head unchanged.\"},{\"time_range_sec\":\"2.5 to 5\",\"action\":\"The frontal airbag deflates into crumpled white fabric draped over the opened wheel hub, remaining visible through 5 s; side curtain airbag stays stowed, left window clear.\"},{\"time_range_sec\":\"4 to 5\",\"action\":\"<|Subject1|> settles upright in the seat, seatbelt across chest and lap.\"}]}],\"quality\":{\"video_quality\":\"Sharp realistic crash-test footage with natural motion blur during the impact phase\",\"text_logos_overlays\":null,\"artifacts\":null}}",
+    "video": "/pan2/2026-12-13-19-25-47-2cbd/v3/fixed2/output.mp4",
+    "read": {
+     "frames": [
+      {
+       "t": 0.25,
+       "front_airbag": false,
+       "side_curtain_airbag": false,
+       "lean": 0,
+       "head_contact": "none",
+       "in_seat": true,
+       "neck_length_ratio": 1
+      },
+      {
+       "t": 0.75,
+       "front_airbag": false,
+       "side_curtain_airbag": false,
+       "lean": 0,
+       "head_contact": "none",
+       "in_seat": true,
+       "neck_length_ratio": 1
+      },
+      {
+       "t": 1.25,
+       "front_airbag": false,
+       "side_curtain_airbag": false,
+       "lean": 1,
+       "head_contact": "none",
+       "in_seat": true,
+       "neck_length_ratio": 1
+      },
+      {
+       "t": 1.75,
+       "front_airbag": true,
+       "side_curtain_airbag": false,
+       "lean": 1,
+       "head_contact": "none",
+       "in_seat": true,
+       "neck_length_ratio": 1.05
+      },
+      {
+       "t": 2.25,
+       "front_airbag": true,
+       "side_curtain_airbag": true,
+       "lean": 2,
+       "head_contact": "airbag",
+       "in_seat": true,
+       "neck_length_ratio": 1.3
+      },
+      {
+       "t": 2.75,
+       "front_airbag": true,
+       "side_curtain_airbag": true,
+       "lean": 3,
+       "head_contact": "airbag",
+       "in_seat": true,
+       "neck_length_ratio": 1.3
+      },
+      {
+       "t": 3.25,
+       "front_airbag": true,
+       "side_curtain_airbag": true,
+       "lean": 3,
+       "head_contact": "airbag",
+       "in_seat": true,
+       "neck_length_ratio": 1.3
+      },
+      {
+       "t": 3.75,
+       "front_airbag": true,
+       "side_curtain_airbag": true,
+       "lean": 2,
+       "head_contact": "airbag",
+       "in_seat": true,
+       "neck_length_ratio": 1.4
+      },
+      {
+       "t": 4.25,
+       "front_airbag": true,
+       "side_curtain_airbag": true,
+       "lean": 1,
+       "head_contact": "none",
+       "in_seat": true,
+       "neck_length_ratio": 1.3
+      },
+      {
+       "t": 4.75,
+       "front_airbag": true,
+       "side_curtain_airbag": true,
+       "lean": 1,
+       "head_contact": "none",
+       "in_seat": true,
+       "neck_length_ratio": 1.1
+      }
+     ],
+     "impact_t": 1.25,
+     "violations": [
+      {
+       "t": 2.25,
+       "type": "scene",
+       "severity": "major",
+       "what": "Side curtain airbag deploys along the left window in a frontal crash where the plan says it should stay stowed; it remains visible through the end of the clip."
+      },
+      {
+       "t": 1.75,
+       "type": "scene",
+       "severity": "minor",
+       "what": "Front airbag is already fully inflated while the dummy has barely moved forward, so the deployment timing looks abrupt."
+      },
+      {
+       "t": 2.75,
+       "type": "anatomy",
+       "severity": "minor",
+       "what": "The head slides to the left edge of the airbag and wraps around it rather than sinking centrally into it."
+      }
+     ],
+     "summary": "The cabin is calm until about 1.25 s, when the view jolts. By 1.75 s the steering-wheel airbag is fully inflated. The dummy lurches forward, reaches a far lean with its head pressed into the airbag at 2.75–3.25 s, then rebounds back into the seat by 4.75 s, with the pelvis staying in the seat throughout. The neck flexes within the normal range (up to about 1.4x) and the dummy stays intact. The main error is a left side curtain airbag that deploys from 2.25 s onward, which contradicts the frontal-crash plan."
+    },
+    "check": {
+     "checks": [
+      {
+       "id": "neck",
+       "label": "Neck stretch (physics allows ~1.4×)",
+       "hard": true,
+       "expected": "≤ 1.5× resting length",
+       "observed": "1.4×",
+       "pass": true
+      },
+      {
+       "id": "anatomy",
+       "label": "Body stays one solid body",
+       "hard": true,
+       "expected": "nothing detaches or passes through the car",
+       "observed": "ok",
+       "pass": true
+      },
+      {
+       "id": "scene",
+       "label": "Nothing important appears or vanishes",
+       "hard": true,
+       "expected": "same cabin, same objects",
+       "observed": "Side curtain airbag deploys along the left window in a frontal crash where the plan says it should stay stowed; it remains visible through the end of the clip. (2.25s)",
+       "pass": false
+      },
+      {
+       "id": "airbag",
+       "label": "Frontal airbag",
+       "hard": true,
+       "expected": "fires",
+       "observed": "fires",
+       "pass": true
+      },
+      {
+       "id": "curtain",
+       "label": "Side curtain airbag (frontal crash)",
+       "hard": true,
+       "expected": "stays stowed",
+       "observed": "deployed",
+       "pass": false
+      },
+      {
+       "id": "lean",
+       "label": "How far the torso is thrown",
+       "hard": false,
+       "expected": "far (42 cm)",
+       "observed": "far",
+       "pass": true
+      },
+      {
+       "id": "head",
+       "label": "What the head hits",
+       "hard": false,
+       "expected": "airbag",
+       "observed": "airbag",
+       "pass": true
+      },
+      {
+       "id": "seat",
+       "label": "Pelvis stays in the seat",
+       "hard": false,
+       "expected": "stays in seat",
+       "observed": "stays in seat",
+       "pass": true
+      },
+      {
+       "id": "timing",
+       "label": "Impact time",
+       "hard": false,
+       "expected": "1.0 s",
+       "observed": "1.3 s",
+       "pass": true
+      }
+     ],
+     "agreement": 0.7777777777777778,
+     "verdict": "reject",
+     "perception": {
+      "headContact": "airbag",
+      "maxLean": 3,
+      "airbag": true,
+      "leftSeat": false,
+      "impactT": 1.25,
+      "neck": 1.4
+     },
+     "minor": [
+      "Front airbag is already fully inflated while the dummy has barely moved forward, so the deployment timing looks abrupt. (1.75s)",
+      "The head slides to the left edge of the airbag and wraps around it rather than sinking centrally into it. (2.75s)"
+     ]
+    },
+    "genSeconds": 11.056
+   }
+  }
+ ],
+ "status": "done",
+ "summary": {
+  "imagined": 4,
+  "passedFirstTry": 1,
+  "fixed": 0,
+  "rejected": 2,
+  "errors": 1,
+  "agreementBefore": 0.7777777777777777,
+  "agreementAfter": 0.8518518518518517,
+  "headContactVotes": {
+   "airbag": 1
+  },
+  "bestVideo": "/pan2/2026-12-13-19-25-47-2cbd/v0/output.mp4",
+  "bestVersion": 0
+ },
+ "finishedAt": "2026-12-13T19:28:08.478Z"
+}

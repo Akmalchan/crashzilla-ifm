@@ -1,0 +1,60 @@
+{
+ "cabin": {
+  "msPerFrame": 1.6,
+  "cuts": [
+   {
+    "cut": 53,
+    "t": 1.767,
+    "predictErrCm": 16.7,
+    "match": 0
+   },
+   {
+    "cut": 66,
+    "t": 2.2,
+    "predictErrCm": 9.2,
+    "match": 0.725
+   },
+   {
+    "cut": 85,
+    "t": 2.833,
+    "predictErrCm": 4.3,
+    "match": 0.896
+   },
+   {
+    "cut": 104,
+    "t": 3.467,
+    "predictErrCm": 3.5,
+    "match": 0.915
+   }
+  ]
+ },
+ "prius": {
+  "msPerFrame": 1.1,
+  "cuts": [
+   {
+    "cut": 78,
+    "t": 2.603,
+    "predictErrCm": 25.7,
+    "match": 0.614
+   },
+   {
+    "cut": 109,
+    "t": 3.637,
+    "predictErrCm": 4.6,
+    "match": 0.887
+   },
+   {
+    "cut": 154,
+    "t": 5.138,
+    "predictErrCm": 3.1,
+    "match": 0.916
+   },
+   {
+    "cut": 200,
+    "t": 6.673,
+    "predictErrCm": 4.8,
+    "match": 0.868
+   }
+  ]
+ }
+}

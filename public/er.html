@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="/demo.js"></script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Crashzilla · ER pager</title>
+<link href="https://fonts.googleapis.com/css2?family=Sedgwick+Ave+Display&family=Montserrat:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/brand.css" />
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: radial-gradient(ellipse at 50% 40%, #16191f 0%, #060708 70%); color: #fff; font-family: Montserrat, system-ui, sans-serif; overflow: hidden; }
+  .stage { height: 100%; display: flex; align-items: center; justify-content: center; gap: 90px; }
+  .side { width: 420px; }
+  .side .k { font: 800 14px "JetBrains Mono"; letter-spacing: .3em; color: #ff2d3d; text-transform: uppercase; }
+  .side h1 { font: 900 64px/0.98 Montserrat; letter-spacing: -.02em; margin: 14px 0 18px; text-transform: uppercase; }
+  .side p { font: 500 19px/1.5 Montserrat; color: #aab2bc; margin: 0; }
+  .side .cz-tag { font-size: 46px; margin-bottom: 26px; }
+  .phone { width: 440px; height: 960px; border-radius: 64px; background: #000; padding: 14px; box-shadow: 0 0 0 2px #2a2f37, 0 40px 120px rgba(0,0,0,.7), 0 0 80px rgba(255,45,61,.0); transition: box-shadow .4s; position: relative; }
+  .phone.ring { animation: buzz .09s linear 8; box-shadow: 0 0 0 2px #ff2d3d, 0 40px 120px rgba(0,0,0,.7), 0 0 90px rgba(255,45,61,.45); }
+  @keyframes buzz { 0% { transform: translateX(0) rotate(0) } 25% { transform: translateX(-5px) rotate(-.6deg) } 75% { transform: translateX(5px) rotate(.6deg) } 100% { transform: translateX(0) } }
+  .screen { width: 100%; height: 100%; border-radius: 52px; background: #0b0d11; overflow: hidden; position: relative; }
+  .notch { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: 120px; height: 34px; background: #000; border-radius: 20px; z-index: 5; }
+  .sb { display: flex; justify-content: space-between; padding: 18px 34px 0; font: 700 15px Montserrat; }
+  .hdr { padding: 18px 24px 6px; }
+  .hdr .h { font: 800 12px "JetBrains Mono"; letter-spacing: .26em; color: #7d8590; text-transform: uppercase; }
+  .hdr .t { font: 900 28px Montserrat; margin-top: 4px; }
+  .idle { margin: 140px 30px 0; text-align: center; color: #5d6570; font: 600 15px "JetBrains Mono"; letter-spacing: .12em; text-transform: uppercase; }
+  .idle .dot { width: 12px; height: 12px; background: #29e3a0; border-radius: 50%; display: inline-block; margin-right: 8px; animation: pulse 1.6s infinite; }
+  @keyframes pulse { 50% { opacity: .25 } }
+  .ban { position: absolute; top: 58px; left: 12px; right: 12px; background: rgba(40,44,52,.96); border-radius: 22px; padding: 14px 16px; display: flex; gap: 12px; align-items: center; transform: translateY(-160%); transition: transform .45s cubic-bezier(.2,1.3,.4,1); z-index: 4; }
+  .ban.in { transform: none; }
+  .ban .ic { width: 40px; height: 40px; border-radius: 10px; background: #ff2d3d; display: grid; place-items: center; font: 900 20px Montserrat; }
+  .ban b { font: 800 15px Montserrat; display: block; }
+  .ban span { font: 500 13px Montserrat; color: #c9ced6; }
+  .card { margin: 6px 14px 0; opacity: 0; transform: translateY(30px); transition: all .5s ease; }
+  .card.in { opacity: 1; transform: none; }
+  .inc { background: #ff2d3d; border-radius: 22px; padding: 16px 18px; }
+  .inc .l { font: 800 12px "JetBrains Mono"; letter-spacing: .24em; }
+  .inc .d { font: 900 30px/1.05 Montserrat; margin: 6px 0 6px; }
+  .inc .m { font: 600 14px Montserrat; opacity: .95; }
+  .sec { margin-top: 10px; background: #151920; border-radius: 20px; padding: 11px 14px; }
+  .sec .l { font: 800 11px "JetBrains Mono"; letter-spacing: .24em; color: #8b939e; margin-bottom: 8px; text-transform: uppercase; }
+  .row { display: flex; align-items: center; gap: 10px; font: 700 15px Montserrat; margin: 5px 0; }
+  .row .n { width: 120px; }
+  .bar { flex: 1; height: 8px; background: #262b33; border-radius: 4px; overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: #ff2d3d; border-radius: 4px; transition: width .9s ease; }
+  .row .p { width: 44px; text-align: right; font: 800 14px "JetBrains Mono"; }
+  .chk { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chk span { font: 800 12px "JetBrains Mono"; letter-spacing: .04em; padding: 7px 9px; border-radius: 12px; background: #262b33; color: #8b939e; transition: all .3s; }
+  .chk span.on { background: #fff; color: #0a0a0a; }
+  .chk span.on::before { content: "✓ "; color: #ff2d3d; }
+  .nums { display: flex; gap: 8px; }
+  .nums div { flex: 1; background: #1d222a; border-radius: 14px; padding: 10px; text-align: center; }
+  .nums b { display: block; font: 900 22px Montserrat; }
+  .nums small { font: 700 10px "JetBrains Mono"; letter-spacing: .14em; color: #8b939e; }
+  .btn { margin-top: 10px; line-height: 1.25; width: 100%; border: 0; border-radius: 20px; padding: 14px; font: 900 17px Montserrat; letter-spacing: .04em; background: #fff; color: #0a0a0a; cursor: pointer; transition: all .3s; }
+  .btn.done { background: #29e3a0; color: #04140d; }
+  .ago { font: 700 12px "JetBrains Mono"; color: #ffd2d6; float: right; letter-spacing: .1em; }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="side">
+    <div class="cz-tag"><span class="cz-tag-word">Crashzilla</span></div>
+    <div class="k">Dispatch · ambulance crew + ER</div>
+    <h1>Help arrives ready.</h1>
+    <p>The car's camera saw the crash. Crashzilla rebuilt what happened to the body and sent this to the ambulance crew and the nearest trauma center: what's likely hurt, what gear to bring to the scene, what the ER should have ready.</p>
+  </div>
+  <div class="phone" id="phone">
+    <div class="screen">
+      <div class="notch"></div>
+      <div class="sb"><span id="clock">23:42</span><span>●●● 5G ▮</span></div>
+      <div class="ban" id="ban"><div class="ic">!</div><div><b>CRASHZILLA · CRASH DETECTED</b><span id="ban-t">Car camera detected a crash · tap to view</span></div></div>
+      <div class="hdr"><div class="h">Dispatch · EMS + ER</div><div class="t">Crash alert</div></div>
+      <div id="body"><div class="idle"><span class="dot"></span>Listening for crashes…</div></div>
+    </div>
+  </div>
+</div>
+<script>
+const $ = (id) => document.getElementById(id);
+const pct = (p) => Math.round(p * 100) + "%";
+const t0 = Date.now(); let shown = null, shownAt = 0;
+const q = new URLSearchParams(location.search);
+setInterval(() => { const d = new Date(); $("clock").textContent = d.toTimeString().slice(0, 5); const a = $("ago"); if (a && shown) a.textContent = `detected ${((Date.now() - shownAt) / 1000 + 0.6).toFixed(0)} s ago`; }, 500);
+function show(a) {
+  shown = a; shownAt = Date.now();
+  $("phone").classList.remove("ring"); void $("phone").offsetWidth; $("phone").classList.add("ring");
+  $("ban-t").textContent = `${a.age} y/o · ${a.belted ? "belted" : "UNBELTED"} · ΔV ${a.deltaV} km/h → ${a.destName}`;
+  $("ban").classList.add("in");
+  setTimeout(() => {
+    $("ban").classList.remove("in");
+    // what the crew should bring, from the predicted injuries + Drex's prep calls
+    const sp = (n) => Math.max(0, ...a.suspects.filter((s) => n.some((k) => s.name.includes(k))).map((s) => s.p));
+    const fl = (n) => a.prep.find((x) => x.name === n)?.p ?? 0;
+    const gear = [
+      ["C-COLLAR + SPINE BOARD", Math.max(fl("C-SPINE"), sp(["Cervical"]))],
+      ["CHEST DECOMPRESSION KIT", sp(["Ribs", "Lungs", "Heart"])],
+      ["O-NEG BLOOD", Math.max(fl("BLOOD BANK"), sp(["aorta", "Liver", "Spleen"]))],
+      ["AIRWAY KIT", Math.max(fl("CT HEAD"), sp(["Brain"]))],
+      ["PELVIC BINDER", sp(["Pelvis"])],
+      ["TRACTION SPLINT", sp(["Femur"])],
+    ].sort((x, y) => y[1] - x[1]);
+    const prep = gear.map(([n, p]) => `<span data-p="${p}">${n} ${pct(p)}</span>`).join("");
+    const erPrep = a.prep.filter((x) => ["TRAUMA TEAM", "CT HEAD", "FAST U/S", "BLOOD BANK"].includes(x.name)).map((x) => `<span data-p="${x.p}">${x.name} ${pct(x.p)}</span>`).join("");
+    const sus = (a.suspects.length ? a.suspects : [{ name: "No serious injury", p: 0.05 }]).map((s) => `<div class="row"><span class="n">${s.name}</span><span class="bar"><i data-w="${Math.round(s.p * 100)}"></i></span><span class="p">${pct(s.p)}</span></div>`).join("");
+    $("body").innerHTML = `<div class="card" id="card">
+      <div class="inc"><div class="l">🚨 CRASH ALERT <span class="ago" id="ago"></span></div><div class="d">→ ${a.destName}</div>
+        <div class="m">${a.age} y/o · ${a.belted ? "belted" : "UNBELTED"} · airbag ${a.airbag ? "yes" : "NO"} · ΔV ${a.deltaV} km/h</div></div>
+      <div class="sec"><div class="l">Expect · serious injury odds</div>${sus}</div>
+      <div class="sec"><div class="l">🚑 Bring to the scene</div><div class="chk">${prep}</div></div>
+      <div class="sec"><div class="l">🏥 ER · have ready</div><div class="chk">${erPrep}</div></div>
+      <button class="btn" id="acc">DISPATCH · LOAD GEAR</button></div>`;
+    requestAnimationFrame(() => $("card").classList.add("in"));
+    setTimeout(() => document.querySelectorAll(".bar i").forEach((i) => (i.style.width = i.dataset.w + "%")), 350);
+    document.querySelectorAll(".chk span").forEach((s, k) => setTimeout(() => s.classList.toggle("on", +s.dataset.p > 0.5), 700 + k * 260));
+    $("acc").onclick = () => { $("acc").textContent = "✓ MEDIC 12 EN ROUTE · GEAR LOADED · TRAUMA BAY 2 READY"; $("acc").classList.add("done"); };
+    if (q.get("accept")) setTimeout(() => $("acc").click(), +q.get("accept"));
+  }, 1700);
+}
+async function poll() {
+  try {
+    const list = await (await fetch("/api/er/alerts")).json();
+    const a = list[0];
+    if (a && a.id !== shown?.id && (a.at > t0 || q.get("replay"))) show(a);
+  } catch {}
+}
+setTimeout(() => { poll(); setInterval(poll, 1000); }, q.get("replay") ? +(q.get("delay") || 1200) : 0);
+</script>
+</body>

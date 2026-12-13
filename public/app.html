@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="/demo.js"></script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Crashzilla · dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Sedgwick+Ave+Display&family=Montserrat:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/brand.css" />
+<link rel="icon" href="/icon.svg" />
+<link rel="stylesheet" href="/style.css" />
+<script type="importmap">{ "imports": { "three": "/three/build/three.module.js", "three/addons/": "/three/examples/jsm/" } }</script>
+</head>
+<body>
+<header>
+  <a class="brand" href="/"><span class="cz-tag"><span class="cz-tag-word">Crashzilla</span></span><small>crash → body → ER</small></a>
+  <div class="status"><span id="st-drex" class="dot">DREX MAX</span><span id="st-llm" class="dot">FRONTIER LLM</span><span id="clock">T+0.000 s</span></div>
+</header>
+
+<main>
+  <section class="col left">
+    <div class="panel video">
+      <div class="ph">01 · CABIN CAMERA <em id="src-name">driver cam · NHTSA 56 km/h · Tesla Model 3</em></div>
+      <div class="srcs" id="srcs">
+        <button class="src on" data-src="/media/cabin.mp4" data-name="driver cam · NHTSA 56 km/h · Tesla Model 3">TESLA M3 · 2018</button>
+        <button class="src" data-src="/media/mercedes.mp4" data-name="driver cam · NHTSA 56 km/h · Mercedes C-Class">MERCEDES C · 2013</button>
+        <button class="src" data-src="/media/prius.mp4" data-name="driver cam · NHTSA 56 km/h · Toyota Prius c">PRIUS C · 2013</button>
+        <label class="src up">UPLOAD<input id="file" type="file" accept="video/*" hidden /></label>
+        <button class="src pan" id="src-pan2" title="PAN 2 makes crashes with known answers; our physics checks them; Drex is graded on them">PAN 2 LAB · GRADE THE CAMERA AI</button>
+      </div>
+      <div class="vidwrap"><video id="vid" src="/media/cabin.mp4" muted playsinline preload="auto" crossorigin="anonymous"></video><canvas id="cut-ov"></canvas><div id="cut-msg" class="cut-msg hidden"></div></div>
+      <button id="btn-scan" class="scanbtn">◉ WATCH THE DRIVER · DREX MAX</button>
+      <div class="cutrow"><button id="btn-cut25" class="src">✂ CAMERA CUT 25%</button><button id="btn-cut50" class="src">✂ CAMERA CUT 50%</button><button id="btn-side" class="src">SIDE VIEW · PAN 2</button></div>
+      <div id="strip" class="strip"></div>
+      <div id="scan-out" class="chips"></div>
+    </div>
+    <div class="panel controls">
+      <div class="ph">02 · OCCUPANT &amp; IMPACT</div>
+      <label>Impact speed <output id="o-speed">56 km/h</output><input id="i-speed" type="range" min="15" max="110" value="56" /></label>
+      <label>Age <output id="o-age">35</output><input id="i-age" type="range" min="6" max="92" value="35" /></label>
+      <div class="toggles">
+        <label class="tg"><input id="i-belt" type="checkbox" checked /><span>SEAT BELT</span></label>
+        <label class="tg"><input id="i-bag" type="checkbox" checked /><span>AIRBAG</span></label>
+        <label class="tg"><input id="i-cmp" type="checkbox" checked /><span>RACE vs LLM</span></label>
+      </div>
+      <div class="ph" style="margin-top:10px">CRASH SCENARIOS</div>
+      <div class="scen">
+        <button data-s='{"speedKmh":56,"belted":true,"airbag":true,"age":35}'>NCAP 56 · BELTED</button>
+        <button data-s='{"speedKmh":56,"belted":false,"airbag":true,"age":35}'>NO SEAT BELT</button>
+        <button data-s='{"speedKmh":56,"belted":false,"airbag":false,"age":35}'>NO BELT · NO AIRBAG</button>
+        <button data-s='{"speedKmh":90,"belted":true,"airbag":true,"age":35}'>HIGHWAY 90</button>
+        <button data-s='{"speedKmh":56,"belted":true,"airbag":true,"age":78}'>ELDERLY 78 Y</button>
+        <button data-s='{"speedKmh":32,"belted":true,"airbag":true,"age":8}'>CITY 32 · CHILD 8 Y</button>
+      </div>
+      <button id="btn-run" class="run">▶ RECONSTRUCT &amp; TRIAGE</button>
+      <button id="btn-batch" class="ghost">⚠ MASS CASUALTY · TRIAGE 100 CRASHES</button>
+    </div>
+  </section>
+
+  <div class="splitter" id="splitter" title="Drag to resize · double-click for big video"><span></span></div>
+  <section class="col center">
+    <canvas id="three"></canvas>
+    <div class="overlay tl"><div class="ph">03 · OCCUPANT RECONSTRUCTION</div><div id="phase">STANDBY</div></div>
+    <div class="overlay bl" id="formulas"></div>
+    <div class="overlay br"><canvas id="chart" width="430" height="170"></canvas></div>
+  </section>
+
+  <section class="col right">
+    <div class="panel">
+      <div class="ph">04 · MEASURED ON THE BODY <em>NHTSA injury criteria</em></div>
+      <div id="metrics" class="metrics"></div>
+    </div>
+    <div class="panel organs">
+      <div class="ph">05 · INJURY ODDS <em id="drex-meta">Drex · per organ</em></div>
+      <div id="organs"></div>
+    </div>
+    <div class="panel er" id="er"><div class="ph">06 · ER PRE-ALERT</div><div class="er-body">Waiting for a crash…</div></div>
+  </section>
+</main>
+
+<footer>
+  <div class="race">
+    <div class="lane"><b>DREX MAX</b><div class="bar"><i id="bar-drex"></i></div><span id="t-drex">—</span></div>
+    <div class="lane"><b id="llm-name">FRONTIER LLM</b><div class="bar"><i id="bar-llm" class="llm"></i></div><span id="t-llm">—</span></div>
+  </div>
+  <div id="verdict" class="verdict">Same crash · same questions · two brains</div>
+</footer>
+
+<section class="analysis" id="analysis">
+  <div class="an-head"><div><div class="an-eb">// analysis · scroll down</div><h2>Rewind the crash</h2></div>
+    <div class="an-ctl"><button id="an-play">▶ PLAY</button><button data-jump="0">0 ms</button><button data-jump="30">IMPACT</button><button data-jump="70">PEAK</button><button data-jump="130">REBOUND</button></div></div>
+  <input id="an-scrub" type="range" min="0" max="200" value="0" />
+  <div id="an-now" class="an-now"></div>
+  <div class="an-grid3">
+    <figure><figcaption>Acceleration (g)</figcaption><canvas id="an-acc" width="1000" height="420"></canvas></figure>
+    <figure><figcaption>Body movement (cm)</figcaption><canvas id="an-mov" width="1000" height="420"></canvas></figure>
+    <figure><figcaption>Femur load (kN)</figcaption><canvas id="an-knee" width="1000" height="420"></canvas></figure>
+  </div>
+  <div class="an-grid2">
+    <figure><figcaption>Injury criteria · NHTSA curves</figcaption><table id="an-crit"></table></figure>
+    <figure><figcaption>Speed &amp; cost · Drex vs LLM</figcaption><table id="an-time"><tr><td class="how">Press RECONSTRUCT &amp; TRIAGE.</td></tr></table></figure>
+  </div>
+  <div class="an-grid2 wide">
+    <figure><figcaption>Organ odds · Drex probability for each severity level (%)</figcaption><table id="an-organs"><tr><td class="how">Press RECONSTRUCT &amp; TRIAGE.</td></tr></table></figure>
+    <figure><figcaption>ER decisions</figcaption><table id="an-er"><tr><td class="how">Press RECONSTRUCT &amp; TRIAGE.</td></tr></table></figure>
+  </div>
+  <figure class="frames-log"><figcaption>Driver camera · what Drex Max saw in every frame (click a row to jump the video)</figcaption><table id="an-frames"></table></figure>
+</section>
+
+<div id="batch" class="modal hidden">
+  <div class="modal-in">
+    <div class="ph">MASS CASUALTY EVENT · every patient triaged by Drex <button id="batch-close">✕</button></div>
+    <div id="batch-head" class="batch-head"></div>
+    <div id="batch-grid" class="batch-grid"></div>
+  </div>
+</div>
+
+<div id="pan2" class="modal hidden">
+  <div class="modal-in p2">
+    <div class="ph">NO CABIN CAMERA · PAN 2 IMAGINES THE CRASH · OUR PHYSICS KEEPS IT HONEST <button id="p2-close">✕</button></div>
+    <div class="p2-top">
+      <div class="p2-in">
+        <div class="p2-k">1 · LAST PHOTO OF THE DRIVER</div>
+        <img id="p2-photo" src="/pan2-frames/cabin_pre_169.jpg" alt="cabin photo" />
+        <div class="p2-presets">
+          <button class="src on" data-preset="tesla">TESLA</button>
+          <button class="src" data-preset="mercedes">MERCEDES</button>
+          <button class="src" data-preset="prius">PRIUS</button>
+          <label class="src">PHOTO<input id="p2-file" type="file" accept="image/*" hidden /></label>
+        </div>
+      </div>
+      <div class="p2-in">
+        <div class="p2-k">2 · CRASH DATA <em>from the car's crash recorder · edit on the dashboard</em></div>
+        <div id="p2-data" class="p2-data"></div>
+        <div class="p2-k">3 · WHAT OUR PHYSICS SAYS MUST HAPPEN</div>
+        <div id="p2-expect" class="p2-expect">…</div>
+        <div class="p2-actions">
+          <label class="p2-n">versions <select id="p2-n"><option>2</option><option>3</option><option selected>4</option></select></label>
+          <button id="p2-go" class="run">▶ IMAGINE THE CRASH · PAN 2</button>
+        </div>
+        <div class="p2-actions"><label class="p2-n">past runs <select id="p2-runs"><option value="">—</option></select></label></div>
+      </div>
+    </div>
+    <div id="p2-sum" class="p2-sum"></div>
+    <div id="p2-grid" class="p2-grid"></div>
+    <div class="p2-foot"><button id="p2-send" class="run" disabled>SEND THE BEST PHYSICS-CHECKED VIDEO TO CRASHZILLA →</button></div>
+  </div>
+</div>
+
+<div id="side" class="modal hidden">
+  <div class="modal-in side-in">
+    <div class="ph">SIDE VIEW THE CABIN CAMERA CAN'T SEE · PAN 2 FROM THE REAL FRAME · FOLLOWS OUR 3D PHYSICS <button id="side-close">✕</button></div>
+    <div class="side-grid">
+      <figure><figcaption>Real camera · the frame PAN 2 starts from</figcaption><img id="side-start" alt="" /></figure>
+      <figure><figcaption>PAN 2 · camera moved to the driver's side</figcaption><div id="side-vid" class="p2-ph">…</div></figure>
+    </div>
+    <div class="p2-k">WHAT OUR 3D PHYSICS TOLD PAN 2 TO SHOW</div>
+    <div id="side-plan" class="p2-expect">…</div>
+  </div>
+</div>
+
+<script type="module" src="/app.js"></script>
+</body>
+</html>

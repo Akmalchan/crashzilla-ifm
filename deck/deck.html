@@ -1,0 +1,112 @@
+<!doctype html>
+<html><head><meta charset="utf-8" />
+<link href="https://fonts.googleapis.com/css2?family=Sedgwick+Ave+Display&family=Montserrat:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Montserrat, sans-serif; color: #0a0a0a; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .s { width: 1600px; height: 900px; position: relative; overflow: hidden; page-break-after: always; background: #fff;
+       background-image: linear-gradient(#ececec 1px, transparent 1px), linear-gradient(90deg, #ececec 1px, transparent 1px); background-size: 64px 64px; padding: 70px 80px; }
+  .dark { background: #000; color: #fff; background-image: none; }
+  .tag { font-family: "Sedgwick Ave Display", cursive; display: inline-block; transform: rotate(-4deg) skewX(-6deg); line-height: .9; }
+  .eb { font: 500 20px "JetBrains Mono"; color: #666; }
+  h1 { font-size: 64px; font-weight: 800; line-height: 1.05; margin: 14px 0 0; letter-spacing: -.01em; }
+  h1 em { font-style: normal; color: #ff2d3d; }
+  p.big { font-size: 26px; line-height: 1.5; color: #222; max-width: 1200px; }
+  .grid { display: grid; border: 2px solid #0a0a0a; background: #fff; margin-top: 44px; }
+  .grid > div { padding: 30px; border-right: 1px solid #ddd; }
+  .grid > div:last-child { border-right: 0; }
+  .n { font: 700 22px "JetBrains Mono"; color: #ff2d3d; }
+  .grid h3 { font-size: 30px; margin: 10px 0 8px; text-transform: uppercase; letter-spacing: .04em; }
+  .grid p { font-size: 21px; margin: 0; color: #333; line-height: 1.45; }
+  .num { font-size: 84px; font-weight: 800; line-height: 1; letter-spacing: -.02em; }
+  .bars { margin-top: 30px; }
+  .bar { display: grid; grid-template-columns: 300px 1fr 170px; gap: 24px; align-items: center; margin: 22px 0; font: 700 26px Montserrat; }
+  .bar i { display: block; height: 34px; background: #0a0a0a; }
+  .bar.l i { background: #bbb; }
+  .bar b { font-family: "JetBrains Mono"; text-align: right; }
+  img.full { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .cap { position: absolute; left: 0; bottom: 0; background: #fff; color: #0a0a0a; font: 700 24px Montserrat; padding: 16px 26px; border-top: 2px solid #0a0a0a; border-right: 2px solid #0a0a0a; }
+</style></head><body>
+
+<div class="s dark" style="padding:0">
+  <div style="display:grid;grid-template-columns:1fr 1fr;height:900px">
+    <div style="position:relative;overflow:hidden"><img src="cab_hit.jpg" style="width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.15)" /></div>
+    <div style="position:relative;overflow:hidden"><img src="unbelted_c.png" style="width:100%;height:100%;object-fit:cover" /></div>
+  </div>
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.65));display:flex;flex-direction:column;align-items:center;justify-content:center">
+    <div class="tag" style="font-size:190px;color:#fff">Crashzilla</div>
+    <div style="margin-top:70px;font:600 26px Montserrat;letter-spacing:.32em;text-transform:uppercase;color:#fff">camera → body → ER</div>
+  </div>
+</div>
+
+<div class="s">
+  <div class="eb">// the problem</div>
+  <h1>The ER learns what broke <em>too late.</em></h1>
+  <div style="margin-top:60px;border:2px solid #0a0a0a;background:#fff;padding:30px 20px"><svg viewBox="0 0 1440 360" width="100%"><line x1="40" y1="210" x2="1400" y2="210" stroke="#0a0a0a" stroke-width="6"/><rect x="40" y="203" width="82" height="14" fill="#e3192b"/><circle cx="40" cy="210" r="14" fill="#0a0a0a"/><line x1="40" y1="180" x2="40" y2="140" stroke="#0a0a0a" stroke-width="2"/><text x="40" y="110" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="34" fill="#0a0a0a">0.1 s</text><text x="40" y="142" text-anchor="middle" font-family="Montserrat" font-weight="600" font-size="20" fill="#0a0a0a" letter-spacing="1">CRASH</text><circle cx="122" cy="210" r="22" fill="#e3192b"/><line x1="122" y1="240" x2="122" y2="260" stroke="#e3192b" stroke-width="2"/><text x="122" y="300" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="40" fill="#e3192b">0.4 s</text><text x="122" y="334" text-anchor="middle" font-family="Montserrat" font-weight="600" font-size="20" fill="#e3192b" letter-spacing="1">CRASHZILLA ALERT</text><circle cx="312" cy="210" r="14" fill="#0a0a0a"/><line x1="312" y1="180" x2="312" y2="140" stroke="#0a0a0a" stroke-width="2"/><text x="312" y="110" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="34" fill="#0a0a0a">~1 min</text><text x="312" y="142" text-anchor="middle" font-family="Montserrat" font-weight="600" font-size="20" fill="#0a0a0a" letter-spacing="1">911 CALL</text><circle cx="652" cy="210" r="14" fill="#0a0a0a"/><line x1="652" y1="240" x2="652" y2="260" stroke="#0a0a0a" stroke-width="2"/><text x="652" y="300" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="34" fill="#0a0a0a">~10 min</text><text x="652" y="334" text-anchor="middle" font-family="Montserrat" font-weight="600" font-size="20" fill="#0a0a0a" letter-spacing="1">AMBULANCE ON SCENE</text><circle cx="1060" cy="210" r="14" fill="#0a0a0a"/><line x1="1060" y1="180" x2="1060" y2="140" stroke="#0a0a0a" stroke-width="2"/><text x="1060" y="110" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="34" fill="#0a0a0a">~30 min</text><text x="1060" y="142" text-anchor="middle" font-family="Montserrat" font-weight="600" font-size="20" fill="#0a0a0a" letter-spacing="1">ER ARRIVAL</text><circle cx="1400" cy="210" r="14" fill="#0a0a0a"/><line x1="1400" y1="240" x2="1400" y2="260" stroke="#0a0a0a" stroke-width="2"/><text x="1400" y="300" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="34" fill="#0a0a0a">later</text><text x="1400" y="334" text-anchor="middle" font-family="Montserrat" font-weight="600" font-size="20" fill="#0a0a0a" letter-spacing="1">CT SCAN</text></svg></div>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);margin-top:0;border:2px solid #0a0a0a;border-top:0;background:#fff">
+    <div style="padding:22px 28px;border-right:1px solid #ddd"><div class="num" style="font-size:60px">60 min</div><p style="font-size:20px;margin:6px 0 0">golden hour</p></div>
+    <div style="padding:22px 28px;border-right:1px solid #ddd"><div class="num" style="font-size:60px">0</div><p style="font-size:20px;margin:6px 0 0">organ info before arrival today</p></div>
+    <div style="padding:22px 28px"><div class="num" style="font-size:60px;color:#e3192b">0.4 s</div><p style="font-size:20px;margin:6px 0 0">with Crashzilla</p></div>
+  </div>
+</div>
+
+<div class="s">
+  <div class="eb">// how it works</div>
+  <h1>Camera → physics → organs → ER</h1>
+  <div class="grid" style="grid-template-columns:repeat(4,1fr)">
+    <div><div class="n">01 · DREX MAX</div><h3>Watch</h3><p>Reads 36 frames of the driver camera: crash phase, airbag, body lean, head contact, violence. 216 decisions in 2.4 s.</p></div>
+    <div><div class="n">02 · PHYSICS</div><h3>Measure</h3><p>Crash pulse + belt + airbag occupant model → HIC, chest deflection, neck Nij, femur load. Same readings as a crash dummy.</p></div>
+    <div><div class="n">03 · NHTSA</div><h3>Score</h3><p>Official NHTSA NCAP injury-risk curves turn the readings into probabilities.</p></div>
+    <div><div class="n">04 · DREX</div><h3>Predict</h3><p>Odds for 14 organs + ER calls: Level I trauma? trauma team, CT head, C-spine, FAST, blood bank.</p></div>
+  </div>
+  <img src="crash3.png" style="width:100%;margin-top:30px;border:2px solid #0a0a0a" />
+</div>
+
+<div class="s">
+  <div class="eb">// results · 12 crashes, both models live, same 19 questions</div>
+  <h1>Drex decides in <em>0.41 s</em>. Claude needs 5.5 s.</h1>
+  <div class="grid" style="grid-template-columns:repeat(4,1fr);margin-top:30px">
+    <div><div class="num">13×</div><p>faster (median, live)</p></div>
+    <div><div class="num">466×</div><p>cheaper · $0.00005 vs $0.022 per triage</p></div>
+    <div><div class="num">148</div><p>patients triaged per minute · Claude: 11</p></div>
+    <div><div class="num">9/12</div><p>same ER destination as Claude · plus real odds, not one guess</p></div>
+  </div>
+  <div style="border:2px solid #0a0a0a;border-top:0;background:#fff;padding:18px 24px 6px">
+    <div style="display:flex;gap:28px;font:700 18px Montserrat;text-transform:uppercase;letter-spacing:.06em"><span>Seconds per crash</span><span style="color:#0a0a0a">■ Drex Max</span><span style="color:#aaa">■ Claude Opus 5.5</span></div>
+    <svg viewBox="0 0 1400 330" width="100%"><line x1="60" x2="1340" y1="290.0" y2="290.0" stroke="#ececec"/><text x="48" y="296.0" font-size="18" text-anchor="end" fill="#777" font-family="JetBrains Mono">0s</text><line x1="60" x2="1340" y1="252.3" y2="252.3" stroke="#ececec"/><text x="48" y="258.3" font-size="18" text-anchor="end" fill="#777" font-family="JetBrains Mono">1s</text><line x1="60" x2="1340" y1="214.5" y2="214.5" stroke="#ececec"/><text x="48" y="220.5" font-size="18" text-anchor="end" fill="#777" font-family="JetBrains Mono">2s</text><line x1="60" x2="1340" y1="176.8" y2="176.8" stroke="#ececec"/><text x="48" y="182.8" font-size="18" text-anchor="end" fill="#777" font-family="JetBrains Mono">3s</text><line x1="60" x2="1340" y1="139.0" y2="139.0" stroke="#ececec"/><text x="48" y="145.0" font-size="18" text-anchor="end" fill="#777" font-family="JetBrains Mono">4s</text><line x1="60" x2="1340" y1="101.3" y2="101.3" stroke="#ececec"/><text x="48" y="107.3" font-size="18" text-anchor="end" fill="#777" font-family="JetBrains Mono">5s</text><line x1="60" x2="1340" y1="63.6" y2="63.6" stroke="#ececec"/><text x="48" y="69.6" font-size="18" text-anchor="end" fill="#777" font-family="JetBrains Mono">6s</text><rect x="74.0" y="274.7" width="35.3" height="15.3" fill="#0a0a0a"/><rect x="117.3" y="65.8" width="35.3" height="224.2" fill="#c9c9c9"/><text x="113.3" y="318" font-size="17" text-anchor="middle" fill="#555" font-family="JetBrains Mono">#1</text><rect x="180.7" y="266.9" width="35.3" height="23.1" fill="#0a0a0a"/><rect x="224.0" y="128.0" width="35.3" height="162.0" fill="#c9c9c9"/><text x="220.0" y="318" font-size="17" text-anchor="middle" fill="#555" font-family="JetBrains Mono">#2</text><rect x="287.3" y="274.9" width="35.3" height="15.1" fill="#0a0a0a"/><rect x="330.7" y="115.3" width="35.3" height="174.7" fill="#c9c9c9"/><text x="326.7" y="318" font-size="17" text-anchor="middle" fill="#555" font-family="JetBrains Mono">#3</text><rect x="394.0" y="274.7" width="35.3" height="15.3" fill="#0a0a0a"/><rect x="437.3" y="53.3" width="35.3" height="236.7" fill="#c9c9c9"/><text x="433.3" y="318" font-size="17" text-anchor="middle" fill="#555" font-family="JetBrains Mono">#4</text><rect x="500.7" y="275.1" width="35.3" height="14.9" fill="#0a0a0a"/><rect x="544.0" y="110.8" width="35.3" height="179.2" fill="#c9c9c9"/><text x="540.0" y="318" font-size="17" text-anchor="middle" fill="#555" font-family="JetBrains Mono">#5</text><rect x="607.3" y="280.2" width="35.3" height="9.8" fill="#0a0a0a"/><rect x="650.7" y="61.3" width="35.3" height="228.7" fill="#c9c9c9"/><text x="646.7" y="318" font-size="17" text-anchor="middle" fill="#555" font-family="JetBrains Mono">#6</text><rect x="714.0" y="275.2" width="35.3" height="14.8" fill="#0a0a0a"/><rect x="757.3" y="83.1" width="35.3" height="206.9" fill="#c9c9c9"/><text x="753.3" y="318" font-size="17" text-anchor="middle" fill="#555" font-family="JetBrains Mono">#7</text><rect x="820.7" y="275.1" width="35.3" height="14.9" fill="#0a0a0a"/><rect x="864.0" y="49.3" width="35.3" height="240.7" fill="#c9c9c9"/><text x="860.0" y="318" font-size="17" text-anchor="middle" fill="#555" font-family="JetBrains Mono">#8</text><rect x="927.3" y="273.7" width="35.3" height="16.3" fill="#0a0a0a"/><rect x="970.7" y="81.4" width="35.3" height="208.6" fill="#c9c9c9"/><text x="966.7" y="318" font-size="17" text-anchor="middle" fill="#555" font-family="JetBrains Mono">#9</text><rect x="1034.0" y="269.6" width="35.3" height="20.4" fill="#0a0a0a"/><rect x="1077.3" y="84.2" width="35.3" height="205.8" fill="#c9c9c9"/><text x="1073.3" y="318" font-size="17" text-anchor="middle" fill="#555" font-family="JetBrains Mono">#10</text><rect x="1140.7" y="272.6" width="35.3" height="17.4" fill="#0a0a0a"/><rect x="1184.0" y="131.1" width="35.3" height="158.9" fill="#c9c9c9"/><text x="1180.0" y="318" font-size="17" text-anchor="middle" fill="#555" font-family="JetBrains Mono">#11</text><rect x="1247.3" y="275.4" width="35.3" height="14.6" fill="#0a0a0a"/><rect x="1290.7" y="91.8" width="35.3" height="198.2" fill="#c9c9c9"/><text x="1286.7" y="318" font-size="17" text-anchor="middle" fill="#555" font-family="JetBrains Mono">#12</text></svg>
+  </div>
+</div>
+
+<div class="s">
+  <div class="eb">// the product · live dashboard</div>
+  <h1>One screen for the ER.</h1>
+  <div style="display:grid;grid-template-columns:1fr 330px;gap:0;margin-top:30px;border:2px solid #0a0a0a;background:#fff">
+    <img src="dash.png" style="width:100%;display:block;border-right:2px solid #0a0a0a" />
+    <div style="display:grid;grid-template-rows:repeat(4,1fr)">
+      <div style="padding:20px 22px;border-bottom:1px solid #ddd"><div class="n">01</div><h3 style="font-size:20px;margin:6px 0 4px">Driver cam</h3><p style="font-size:16px;margin:0;color:#444">Drex Max reads 36 frames</p></div>
+      <div style="padding:20px 22px;border-bottom:1px solid #ddd"><div class="n">02</div><h3 style="font-size:20px;margin:6px 0 4px">X-ray replay</h3><p style="font-size:16px;margin:0;color:#444">body motion synced to the video</p></div>
+      <div style="padding:20px 22px;border-bottom:1px solid #ddd"><div class="n">03</div><h3 style="font-size:20px;margin:6px 0 4px">Dummy readings</h3><p style="font-size:16px;margin:0;color:#444">HIC · chest · neck · femur → NHTSA risk</p></div>
+      <div style="padding:20px 22px"><div class="n">04</div><h3 style="font-size:20px;margin:6px 0 4px">Organ odds + ER call</h3><p style="font-size:16px;margin:0;color:#444">live race vs Claude at the bottom</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="s">
+  <div class="eb">// same crash · one difference</div>
+  <h1>Chance of a serious injury</h1>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);margin-top:36px;border:2px solid #0a0a0a;background:#fff"><div style="text-align:center;padding:26px 0;border-right:1px solid #ddd">
+  <svg width="230" height="230" viewBox="0 0 230 230"><circle cx="115" cy="115" r="90" fill="none" stroke="#eee" stroke-width="22"/><circle cx="115" cy="115" r="90" fill="none" stroke="#0f9d6b" stroke-width="22" stroke-dasharray="565.5" stroke-dashoffset="497.6" transform="rotate(-90 115 115)"/><text x="115" y="130" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="50" fill="#0f9d6b">12%</text></svg>
+  <div style="font:800 24px Montserrat;letter-spacing:.08em;margin-top:8px">BELTED</div></div><div style="text-align:center;padding:26px 0;border-right:1px solid #ddd">
+  <svg width="230" height="230" viewBox="0 0 230 230"><circle cx="115" cy="115" r="90" fill="none" stroke="#eee" stroke-width="22"/><circle cx="115" cy="115" r="90" fill="none" stroke="#e3192b" stroke-width="22" stroke-dasharray="565.5" stroke-dashoffset="5.7" transform="rotate(-90 115 115)"/><text x="115" y="130" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="50" fill="#e3192b">99%</text></svg>
+  <div style="font:800 24px Montserrat;letter-spacing:.08em;margin-top:8px">NO BELT</div></div><div style="text-align:center;padding:26px 0;border-right:1px solid #ddd">
+  <svg width="230" height="230" viewBox="0 0 230 230"><circle cx="115" cy="115" r="90" fill="none" stroke="#eee" stroke-width="22"/><circle cx="115" cy="115" r="90" fill="none" stroke="#e07800" stroke-width="22" stroke-dasharray="565.5" stroke-dashoffset="333.6" transform="rotate(-90 115 115)"/><text x="115" y="130" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="50" fill="#e07800">41%</text></svg>
+  <div style="font:800 24px Montserrat;letter-spacing:.08em;margin-top:8px">AGE 78</div></div><div style="text-align:center;padding:26px 0;border-right:1px solid #ddd">
+  <svg width="230" height="230" viewBox="0 0 230 230"><circle cx="115" cy="115" r="90" fill="none" stroke="#eee" stroke-width="22"/><circle cx="115" cy="115" r="90" fill="none" stroke="#e3192b" stroke-width="22" stroke-dasharray="565.5" stroke-dashoffset="0.0" transform="rotate(-90 115 115)"/><text x="115" y="130" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="50" fill="#e3192b">100%</text></svg>
+  <div style="font:800 24px Montserrat;letter-spacing:.08em;margin-top:8px">90 KM/H</div></div></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;border:2px solid #0a0a0a;border-top:0;height:300px;overflow:hidden">
+    <div style="position:relative;border-right:2px solid #0a0a0a;overflow:hidden"><img src="crash3.png" style="width:100%;height:100%;object-fit:cover;object-position:left" /><span style="position:absolute;left:0;bottom:0;background:#fff;font:800 20px Montserrat;padding:8px 16px;border-top:2px solid #0a0a0a;border-right:2px solid #0a0a0a">BELTED</span></div>
+    <div style="position:relative;overflow:hidden"><img src="unbelted_c.png" style="width:100%;height:100%;object-fit:cover" /><span style="position:absolute;left:0;bottom:0;background:#e3192b;color:#fff;font:800 20px Montserrat;padding:8px 16px">NO BELT → LEVEL I TRAUMA</span></div>
+  </div>
+</div>
+</body></html>
